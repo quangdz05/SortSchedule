@@ -1,0 +1,77 @@
+﻿ResidentCount: 33
+GuestCount: 38
+
+[Resident]
+Cấn Văn Hảo
+Chu Đình Tới, Nguyễn Thục Quyên
+Đinh Đức Mạnh
+Đinh Thị Minh Nguyệt
+Đỗ Tiến Thành
+Hà Thị Kim Dung
+Hoàng Minh Tuấn
+Hoàng Thế Tuấn
+Hoàng Trọng Tiến
+Lê Anh Ngọc
+Lê Đức Thịnh
+Michael Omar
+Micheal Omar
+Nghiêm Thị Lịch
+Nguyễn Đình Trần Long
+Nguyễn Đức Anh
+Nguyễn Hoàng Vũ
+Nguyễn Hữu Cầm
+Nguyễn Ngọc Tân
+Nguyễn Quang Thuận
+Nguyễn Tất Thắng
+Nguyễn Thái Cường
+Nguyễn Thanh Tùng
+Nguyễn Thị Hồng Vân
+Nguyễn Thị Hồng Vân, Trương Công Đoàn
+Nguyễn Tiến Hà
+Nguyễn Trọng Hiếu
+Nguyễn Văn Hạnh
+Phạm Đức Huyền Yến
+Phạm Thị Thanh Thủy
+Tạ Quang Ngọc
+Trần Thị Ngân
+Trần Thị Oanh
+
+[Guest]
+Bùi Nguyên Quốc Trình
+Bùi Nhật Lệ, Nguyễn Thục Quyên
+Đào Tùng
+Đào Văn Thịnh
+Hà Mạnh Hùng
+Lê Thị Tú Kiên
+Lương Chí Thọ
+Nguyễn Anh Tuấn (ĐH Đông Đô)
+Nguyễn Duy Thành
+Nguyễn Hà Nam
+Nguyễn Hải Thanh
+Nguyễn Kim Sao
+Nguyễn Như Thắng
+Nguyễn Quốc Khánh
+Nguyễn Thi Thu Thủy
+Nguyễn Thị Tuyết Mai
+Nguyễn Thị Vân Anh
+Nguyễn Văn Tánh
+Nguyễn Viết Hùng
+Phạm Đức Thọ
+Phạm Hải Yến
+Phạm Hồng Quân
+Phạm Quang Khoái
+Phạm Thị Kim Dung
+Phạm Thị Việt Hương
+Phạm Văn Đại
+Phong Thị Thu Huyền
+Tạ Chí Hiếu
+Tạ Đình Quý
+Thân Văn Thái, Chu Đình Tới
+Thân Văn Thái, Vũ Thị Huệ
+Trần Đức Quỳnh
+Trần Quang Tuyến, Lê Văn Đạo, Nguyễn Việt Cường
+Trần Tiến Tâm
+Trương Công Đoàn
+TS. Phạm Thị Thanh Thủy
+Vũ Đức Minh
+Vũ Thị Huệ

@@ -1,0 +1,25 @@
+{
+  "worktrees": {
+    "wt-1777298849686-1": {
+      "branch": "paper-sing",
+      "path": "d:\\SortSchedule\\.kilo\\worktrees\\paper-sing",
+      "parentBranch": "main",
+      "createdAt": "2026-04-27T14:07:29.686Z",
+      "remote": "origin"
+    }
+  },
+  "sessions": {
+    "ses_230bbbf9dffeNaXWSR1XqgRcDJ": {
+      "worktreeId": "wt-1777298849686-1",
+      "createdAt": "2026-04-27T14:07:29.905Z"
+    }
+  },
+  "tabOrder": {
+    "local": [
+      "pending:1"
+    ]
+  },
+  "worktreeOrder": [
+    "wt-1777298849686-1"
+  ]
+}

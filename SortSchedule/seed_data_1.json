@@ -1,0 +1,6348 @@
+﻿{
+  "faculties": [
+    {
+      "id": 1,
+      "name": "Khoa Các khoa học ứng dụng"
+    }
+  ],
+  "majors": [
+    {
+      "id": 1,
+      "name": "Tin học và Kĩ thuật máy tính",
+      "facultyName": "Khoa Các khoa học ứng dụng"
+    },
+    {
+      "id": 2,
+      "name": "Phân tích dữ liệu kinh doanh",
+      "facultyName": "Khoa Các khoa học ứng dụng"
+    },
+    {
+      "id": 3,
+      "name": "Hệ thống thông tin quản lí",
+      "facultyName": "Khoa Các khoa học ứng dụng"
+    },
+    {
+      "id": 4,
+      "name": "Tự động hóa và Tin học",
+      "facultyName": "Khoa Các khoa học ứng dụng"
+    }
+  ],
+  "teachers": [
+    {
+      "id": 1,
+      "name": "Hà Thị Kim Dung",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 2,
+      "name": "Phạm Thị Thanh Thủy",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 3,
+      "name": "Trương Công Đoàn",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 8
+    },
+    {
+      "id": 4,
+      "name": "Michael Omar",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 4
+    },
+    {
+      "id": 5,
+      "name": "Nguyễn Duy Thành",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 9
+    },
+    {
+      "id": 6,
+      "name": "Nguyễn Thi Thu Thủy",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 7,
+      "name": "Phạm Thị Kim Dung",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 8,
+      "name": "Trần Đức Quỳnh",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 3
+    },
+    {
+      "id": 9,
+      "name": "Hoàng Trọng Tiến",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 12
+    },
+    {
+      "id": 10,
+      "name": "Trần Thị Ngân",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 14
+    },
+    {
+      "id": 11,
+      "name": "Tạ Đình Quý",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 12,
+      "name": "Nguyễn Tiến Hà",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 9
+    },
+    {
+      "id": 13,
+      "name": "TS. Phạm Thị Thanh Thủy",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 14,
+      "name": "Nguyễn Văn Tánh",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 5
+    },
+    {
+      "id": 15,
+      "name": "Nguyễn Thái Cường",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 16,
+      "name": "Nguyễn Kim Sao",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 17,
+      "name": "Lương Chí Thọ",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 21
+    },
+    {
+      "id": 18,
+      "name": "Đỗ Tiến Thành",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 9
+    },
+    {
+      "id": 19,
+      "name": "Nguyễn Đình Trần Long",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 20,
+      "name": "Nguyễn Thị Vân Anh",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 3
+    },
+    {
+      "id": 21,
+      "name": "Micheal Omar",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 22,
+      "name": "Nguyễn Thị Hồng Vân",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 23,
+      "name": "Đinh Thị Minh Nguyệt",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 24,
+      "name": "Trần Thị Oanh",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 12
+    },
+    {
+      "id": 25,
+      "name": "Lê Thị Tú Kiên",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 26,
+      "name": "Nguyễn Tất Thắng",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 5
+    },
+    {
+      "id": 27,
+      "name": "Trần Quang Tuyến, Lê Văn Đạo, Nguyễn Việt Cường",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 4
+    },
+    {
+      "id": 28,
+      "name": "Nguyễn Hữu Cầm",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 29,
+      "name": "Cấn Văn Hảo",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 3
+    },
+    {
+      "id": 30,
+      "name": "Nguyễn Hải Thanh",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 31,
+      "name": "Trần Tiến Tâm",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 12
+    },
+    {
+      "id": 32,
+      "name": "Nguyễn Trọng Hiếu",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 3
+    },
+    {
+      "id": 33,
+      "name": "Phạm Hồng Quân",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 3
+    },
+    {
+      "id": 34,
+      "name": "Nguyễn Hoàng Vũ",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 5
+    },
+    {
+      "id": 35,
+      "name": "Nguyễn Đức Anh",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 3
+    },
+    {
+      "id": 36,
+      "name": "Nguyễn Viết Hùng",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 37,
+      "name": "Đào Tùng",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 38,
+      "name": "Nguyễn Ngọc Tân",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 12
+    },
+    {
+      "id": 39,
+      "name": "Vũ Đức Minh",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 40,
+      "name": "Tạ Quang Ngọc",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 9
+    },
+    {
+      "id": 41,
+      "name": "Nguyễn Thị Hồng Vân, Trương Công Đoàn",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 2
+    },
+    {
+      "id": 42,
+      "name": "Phạm Thị Việt Hương",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 43,
+      "name": "Nghiêm Thị Lịch",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 3
+    },
+    {
+      "id": 44,
+      "name": "Nguyễn Hà Nam",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 3
+    },
+    {
+      "id": 45,
+      "name": "Phạm Hải Yến",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 46,
+      "name": "Chu Đình Tới, Nguyễn Thục Quyên",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 3
+    },
+    {
+      "id": 47,
+      "name": "Phạm Văn Đại",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 48,
+      "name": "Vũ Thị Huệ",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 10
+    },
+    {
+      "id": 49,
+      "name": "Thân Văn Thái, Chu Đình Tới",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 4
+    },
+    {
+      "id": 50,
+      "name": "Thân Văn Thái, Vũ Thị Huệ",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 4
+    },
+    {
+      "id": 51,
+      "name": "Hoàng Minh Tuấn",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 3
+    },
+    {
+      "id": 52,
+      "name": "Nguyễn Anh Tuấn (ĐH Đông Đô)",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 53,
+      "name": "Lê Anh Ngọc",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 54,
+      "name": "Bùi Nhật Lệ, Nguyễn Thục Quyên",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 55,
+      "name": "Tạ Chí Hiếu",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 56,
+      "name": "Đinh Đức Mạnh",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 12
+    },
+    {
+      "id": 57,
+      "name": "Phạm Đức Thọ",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 9
+    },
+    {
+      "id": 58,
+      "name": "Nguyễn Quốc Khánh",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 59,
+      "name": "Nguyễn Thanh Tùng",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 3
+    },
+    {
+      "id": 60,
+      "name": "Phạm Quang Khoái",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 3
+    },
+    {
+      "id": 61,
+      "name": "Nguyễn Văn Hạnh",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 3
+    },
+    {
+      "id": 62,
+      "name": "Lê Đức Thịnh",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 7
+    },
+    {
+      "id": 63,
+      "name": "Nguyễn Như Thắng",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 4
+    },
+    {
+      "id": 64,
+      "name": "Phong Thị Thu Huyền",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 4
+    },
+    {
+      "id": 65,
+      "name": "Nguyễn Thị Tuyết Mai",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 4
+    },
+    {
+      "id": 66,
+      "name": "Hoàng Thế Tuấn",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 3
+    },
+    {
+      "id": 67,
+      "name": "Đào Văn Thịnh",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 3
+    },
+    {
+      "id": 68,
+      "name": "Nguyễn Quang Thuận",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 6
+    },
+    {
+      "id": 69,
+      "name": "Hà Mạnh Hùng",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 9
+    },
+    {
+      "id": 70,
+      "name": "Bùi Nguyên Quốc Trình",
+      "teacherType": 1,
+      "timezone": null,
+      "maxSlotsPerWeek": 4
+    },
+    {
+      "id": 71,
+      "name": "Phạm Đức Huyền Yến",
+      "teacherType": 0,
+      "timezone": null,
+      "maxSlotsPerWeek": 3
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "name": "Phòng 501, số 1 Phan Tây Nhạc (501-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 2,
+      "name": "Phòng 502, số 1 Phan Tây Nhạc (502-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 3,
+      "name": "Phòng 504, số 1 Phan Tây Nhạc (504-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 4,
+      "name": "Phòng 506, số 1 Phan Tây Nhạc (506-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 5,
+      "name": "Phòng 507, số 1 Phan Tây Nhạc (507-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 6,
+      "name": "Phòng 508, số 1 Phan Tây Nhạc (508-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 7,
+      "name": "Phòng 512, số 1 Phan Tây Nhạc (512-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 8,
+      "name": "Phòng 514, số 1 Phan Tây Nhạc (514-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 9,
+      "name": "Phòng 601, số 1 Phan Tây Nhạc (601-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 10,
+      "name": "Phòng 602, số 1 Phan Tây Nhạc (602-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 11,
+      "name": "Phòng 603, số 1 Phan Tây Nhạc (603-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 12,
+      "name": "Phòng 604, số 1 Phan Tây Nhạc (604-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 13,
+      "name": "Phòng 605, số 1 Phan Tây Nhạc (605-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 14,
+      "name": "Phòng 606, số 1 Phan Tây Nhạc (606-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 15,
+      "name": "Phòng 607, số 1 Phan Tây Nhạc (607-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 16,
+      "name": "Phòng học 101 số 1 Phan Tây Nhạc (101-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 17,
+      "name": "Phòng học 102, số 1 Phan Tây Nhạc (102-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 18,
+      "name": "Phòng học 103, số 1 Phan Tây Nhạc (103-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 19,
+      "name": "Phòng học 107, số 1 Phan Tây Nhạc (107-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 20,
+      "name": "Phòng học 401, số 1 Phan Tây Nhạc (401-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 21,
+      "name": "Phòng học 402, số 1 Phan Tây Nhạc (402-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 22,
+      "name": "Phòng học 403, số 1 Phan Tây Nhạc (403-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 23,
+      "name": "Phòng học 404, số 1 Phan Tây Nhạc (404-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 24,
+      "name": "Phòng học 405, số 1 Phan Tây Nhạc (405-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 25,
+      "name": "Phòng học 406, số 1 Phan Tây Nhạc (406-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 26,
+      "name": "Phòng học 407, số 1 Phan Tây Nhạc (407-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 27,
+      "name": "Phòng học 408, số 1 Phan Tây Nhạc (408-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 28,
+      "name": "Phòng học 412, số 1 Phan Tây Nhạc (412-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 29,
+      "name": "Phòng học 616, số 1 Phan Tây Nhạc (616-TVB)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 30,
+      "name": "Phong thuc hanh 01-409, số 1 Phan Tây Nhạc (TH01-R409)",
+      "capacity": 40,
+      "roomType": 1
+    },
+    {
+      "id": 31,
+      "name": "Phòng thực hành 02 - 513, số 1 Phan Tây Nhạc (TH02-R513)",
+      "capacity": 40,
+      "roomType": 1
+    },
+    {
+      "id": 32,
+      "name": "P401-G7 (401 G7)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 33,
+      "name": "Phòng máy nhà G7, 144 Xuân Thủy (PM G7)",
+      "capacity": 40,
+      "roomType": 1
+    },
+    {
+      "id": 34,
+      "name": "P501 Nhà D2, 144 Xuân Thủy (P501-D2)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 35,
+      "name": "P502 Nhà D2, 144 Xuân Thủy (P502-D2)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 36,
+      "name": "P503 Nhà D2, 144 Xuân Thủy (P503-D2)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 37,
+      "name": "P504 Nhà D2, 144 Xuân Thủy (P504-D2)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 38,
+      "name": "P602 Nhà D2, 144 Xuân Thủy (P602-D2)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 39,
+      "name": "P603 Nhà D2, 144 Xuân Thủy (P603-D2)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 40,
+      "name": "P604 Nhà D2, 144 Xuân Thủy (P604-D2)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 41,
+      "name": "P702 Nhà D2, 144 Xuân Thủy (P702-D2)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 42,
+      "name": "Phong 101-HT1, Hòa Lạc (101-HT1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 43,
+      "name": "Phong 103-HT1, Hòa Lạc (103-HT1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 44,
+      "name": "Phong 104-HT1, Hòa Lạc (104-HT1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 45,
+      "name": "Phong 105-HT1, Hòa Lạc (105-HT1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 46,
+      "name": "Phong 107-HT1, Hòa Lạc (107-HT1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 47,
+      "name": "Phong 109-HT1, Hòa Lạc (109-HT1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 48,
+      "name": "Phong 110-HT1, Hòa Lạc (110-HT1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 49,
+      "name": "Phong 112-HT1, Hòa Lạc (112-HT1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 50,
+      "name": "Phong 205-HT1, Hòa Lạc (205-HT1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 51,
+      "name": "Phong 206-HT1, Hòa Lạc (206-HT1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 52,
+      "name": "Phong 207-HT1, Hòa Lạc (207-HT1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 53,
+      "name": "Phong 208-HT1, Hòa Lạc (208-HT1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 54,
+      "name": "Phong 209-HT1, Hòa Lạc (209-HT1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 55,
+      "name": "Phong 211-HT1, Hòa Lạc (211-HT1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 56,
+      "name": "Phong 212-HT1, Hòa Lạc (212-HT1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 57,
+      "name": "Phong 213-HT1, Hòa Lạc (213-HT1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 58,
+      "name": "Phong 214-HT1, Hòa Lạc (214-HT1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 59,
+      "name": "MS Teams 01 (MS Teams 1)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 60,
+      "name": "MS Teams 02 (MS Teams 2)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 61,
+      "name": "MS Teams 03 (MS Teams 3)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 62,
+      "name": "MS Teams 04 (MS Teams 4)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 63,
+      "name": "MS Teams 05 (MS Teams 5)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 64,
+      "name": "MS Teams 06 (MS Teams 6)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 65,
+      "name": "MS Teams 13 (13)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 66,
+      "name": "MS Teams 14 (14)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 67,
+      "name": "MS Teams 15 (15)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 68,
+      "name": "MS Teams 16 (16)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 69,
+      "name": "MS Teams 23 (23)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 70,
+      "name": "MS Teams 32 (32)",
+      "capacity": 40,
+      "roomType": 0
+    },
+    {
+      "id": 71,
+      "name": "Sân vận động Đại học Ngoại ngữ (SVĐ ĐHNN)",
+      "capacity": 40,
+      "roomType": 2
+    },
+    {
+      "id": 72,
+      "name": "Sân vận động Đại học Ngoại ngữ (SVĐ ĐHNN 1)",
+      "capacity": 40,
+      "roomType": 2
+    },
+    {
+      "id": 73,
+      "name": "Sân vận động Đại học Ngoại ngữ (SVĐ ĐHNN 2)",
+      "capacity": 40,
+      "roomType": 2
+    },
+    {
+      "id": 74,
+      "name": "Sân vận động Đại học Ngoại ngữ (SVĐ ĐHNN 3)",
+      "capacity": 40,
+      "roomType": 2
+    },
+    {
+      "id": 75,
+      "name": "Sân vận động Đại học Ngoại ngữ (SVĐ ĐHNN 4)",
+      "capacity": 40,
+      "roomType": 2
+    },
+    {
+      "id": 76,
+      "name": "Sân vận động Đại học Ngoại ngữ (SVĐ ĐHNN 5)",
+      "capacity": 40,
+      "roomType": 2
+    },
+    {
+      "id": 77,
+      "name": "Trung tâm Giáo dục và Thể thao tại Hòa Lạc (SVĐ HL1)",
+      "capacity": 40,
+      "roomType": 2
+    },
+    {
+      "id": 78,
+      "name": "Trung tâm Giáo dục và Thể thao tại Hòa Lạc (SVĐ HL2)",
+      "capacity": 40,
+      "roomType": 2
+    }
+  ],
+  "subjects": [
+    {
+      "id": 1,
+      "name": "Blockchain và tiền kĩ thuật số",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 2,
+      "name": "Các chủ đề nâng cao trong khoa học dữ liệu",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 3,
+      "name": "Các công nghệ dựa trên nền công nghệ thông tin",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 4,
+      "name": "Các giải pháp kinh doanh cho doanh nghiệp",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 5,
+      "name": "Các hệ hỗ trợ ra quyết định",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 6,
+      "name": "Các hệ thống thông tin doanh nghiệp",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 7,
+      "name": "Các phương pháp định lượng trong quản lí",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 8,
+      "name": "Các quy trình và công nghệ ngân hàng bán lẻ",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 9,
+      "name": "Cấu trúc dữ liệu và giải thuật",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 10,
+      "name": "Chuẩn bị dữ liệu và trực quan hoá",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 11,
+      "name": "Chuyển đổi số",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 12,
+      "name": "Cơ sở dữ liệu",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 13,
+      "name": "Công nghệ chuỗi khối cho các dự án tài chính",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 14,
+      "name": "Đổi mới công nghệ thông tin và kinh doanh",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 15,
+      "name": "Dự án I",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 16,
+      "name": "Dự án II",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 17,
+      "name": "Giải tích 2",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 18,
+      "name": "Hệ thống hoạch định nguồn lực doanh nghiệp",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 19,
+      "name": "Hệ thống thông tin và các quy trình kinh doanh",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 20,
+      "name": "Học máy",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 21,
+      "name": "Khoa học Quản lí",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 22,
+      "name": "Kĩ năng số và đổi mới sáng tạo",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 23,
+      "name": "Kinh doanh thông minh và kho dữ liệu",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 24,
+      "name": "Kinh tế lượng",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 25,
+      "name": "Lập trình Java",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 26,
+      "name": "Lập trình Python cho kinh doanh số",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 27,
+      "name": "Lí thuyết xác suất và thống kê toán",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 28,
+      "name": "Lí thuyết xác suất và thống kê toán (cho kĩ thuật)",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 29,
+      "name": "Lí thuyết xác suất và thống kê toán cho kĩ thuật",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 30,
+      "name": "Logic học đại cương",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 31,
+      "name": "Mô hình hóa và thiết kế các hệ thống thông tin",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 32,
+      "name": "Nghiên cứu và phân tích dữ liệu trong kinh doanh số",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 33,
+      "name": "Ngôn ngữ lập trình cho Khoa học dữ liệu",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 34,
+      "name": "Nhập môn Hệ thống thông tin quản lí",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 35,
+      "name": "Nhập môn Khoa học dữ liệu",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 36,
+      "name": "Nhập môn phân tích dữ liệu kinh doanh",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 37,
+      "name": "Phân tích dữ liệu lớn",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 38,
+      "name": "Phân tích dữ liệu nâng cao",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 39,
+      "name": "Phân tích quy trình kinh doanh",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 40,
+      "name": "Phát triển bản thân và tính chuyên nghiệp",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 41,
+      "name": "Phát triển cơ sở dữ liệu nâng cao",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 42,
+      "name": "Phương pháp nghiên cứu cho Khoa học tự nhiên và Công nghệ",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 43,
+      "name": "Phương pháp số",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 44,
+      "name": "Phương trình đạo hàm riêng",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 45,
+      "name": "Phương trình vi phân",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 46,
+      "name": "Quản lí các hệ thống thông tin",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 47,
+      "name": "Quản trị dự án công nghệ thông tin",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 48,
+      "name": "Quyền sở hữu trí tuệ",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 49,
+      "name": "Thiết kế đa phương tiện và phát triển Web",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 50,
+      "name": "Thiết kế và phát triển ứng dụng web",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 51,
+      "name": "Thiết kế và quản lí Web",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 52,
+      "name": "Thống kê kinh tế",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 53,
+      "name": "Toán cao cấp",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 54,
+      "name": "Toán kinh tế",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 55,
+      "name": "Toán rời rạc",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 56,
+      "name": "Tối ưu hóa ứng dụng",
+      "requiredRoomType": 0
+    },
+    {
+      "id": 57,
+      "name": "Trí tuệ nhân tạo",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 58,
+      "name": "Vật lí cho Tin học và Kĩ thuật máy tính",
+      "requiredRoomType": 1
+    },
+    {
+      "id": 59,
+      "name": "Vật lí đại cương",
+      "requiredRoomType": 0
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "name": "Blockchain và tiền kĩ thuật số",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 2,
+      "name": "Các chủ đề nâng cao trong khoa học dữ liệu",
+      "requiredRoomType": 1,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 3,
+      "name": "Các công nghệ dựa trên nền công nghệ thông tin",
+      "requiredRoomType": 1,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 2
+    },
+    {
+      "id": 4,
+      "name": "Các giải pháp kinh doanh cho doanh nghiệp",
+      "requiredRoomType": 0,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 1,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 5,
+      "name": "Các hệ hỗ trợ ra quyết định",
+      "requiredRoomType": 1,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 6,
+      "name": "Các hệ thống thông tin doanh nghiệp",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 1,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 7,
+      "name": "Các phương pháp định lượng trong quản lí",
+      "requiredRoomType": 1,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 8,
+      "name": "Các quy trình và công nghệ ngân hàng bán lẻ",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 9,
+      "name": "Cấu trúc dữ liệu và giải thuật",
+      "requiredRoomType": 1,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 10,
+      "name": "Chuẩn bị dữ liệu và trực quan hoá",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 1,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 11,
+      "name": "Chuyển đổi số",
+      "requiredRoomType": 0,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 12,
+      "name": "Cơ sở dữ liệu",
+      "requiredRoomType": 0,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 13,
+      "name": "Công nghệ chuỗi khối cho các dự án tài chính",
+      "requiredRoomType": 0,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 1,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 14,
+      "name": "Đổi mới công nghệ thông tin và kinh doanh",
+      "requiredRoomType": 1,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 15,
+      "name": "Dự án I",
+      "requiredRoomType": 1,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 16,
+      "name": "Dự án II",
+      "requiredRoomType": 1,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 2
+    },
+    {
+      "id": 17,
+      "name": "Giải tích 2",
+      "requiredRoomType": 0,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 18,
+      "name": "Hệ thống hoạch định nguồn lực doanh nghiệp",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 19,
+      "name": "Hệ thống thông tin và các quy trình kinh doanh",
+      "requiredRoomType": 1,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 20,
+      "name": "Học máy",
+      "requiredRoomType": 0,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 21,
+      "name": "Khoa học Quản lí",
+      "requiredRoomType": 0,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 2
+    },
+    {
+      "id": 22,
+      "name": "Kĩ năng số và đổi mới sáng tạo",
+      "requiredRoomType": 1,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 2
+    },
+    {
+      "id": 23,
+      "name": "Kinh doanh thông minh và kho dữ liệu",
+      "requiredRoomType": 0,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 24,
+      "name": "Kinh tế lượng",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 1,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 25,
+      "name": "Lập trình Java",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 26,
+      "name": "Lập trình Python cho kinh doanh số",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 27,
+      "name": "Lí thuyết xác suất và thống kê toán",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 28,
+      "name": "Lí thuyết xác suất và thống kê toán (cho kĩ thuật)",
+      "requiredRoomType": 1,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 29,
+      "name": "Lí thuyết xác suất và thống kê toán cho kĩ thuật",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 30,
+      "name": "Logic học đại cương",
+      "requiredRoomType": 0,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 2
+    },
+    {
+      "id": 31,
+      "name": "Mô hình hóa và thiết kế các hệ thống thông tin",
+      "requiredRoomType": 1,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 32,
+      "name": "Nghiên cứu và phân tích dữ liệu trong kinh doanh số",
+      "requiredRoomType": 0,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 33,
+      "name": "Ngôn ngữ lập trình cho Khoa học dữ liệu",
+      "requiredRoomType": 1,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 34,
+      "name": "Nhập môn Hệ thống thông tin quản lí",
+      "requiredRoomType": 1,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 2
+    },
+    {
+      "id": 35,
+      "name": "Nhập môn Khoa học dữ liệu",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 36,
+      "name": "Nhập môn phân tích dữ liệu kinh doanh",
+      "requiredRoomType": 1,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 2
+    },
+    {
+      "id": 37,
+      "name": "Phân tích dữ liệu lớn",
+      "requiredRoomType": 0,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 38,
+      "name": "Phân tích dữ liệu nâng cao",
+      "requiredRoomType": 1,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 2
+    },
+    {
+      "id": 39,
+      "name": "Phân tích quy trình kinh doanh",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 1,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 40,
+      "name": "Phát triển bản thân và tính chuyên nghiệp",
+      "requiredRoomType": 0,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 41,
+      "name": "Phát triển cơ sở dữ liệu nâng cao",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 42,
+      "name": "Phương pháp nghiên cứu cho Khoa học tự nhiên và Công nghệ",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 2
+    },
+    {
+      "id": 43,
+      "name": "Phương pháp số",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 44,
+      "name": "Phương trình đạo hàm riêng",
+      "requiredRoomType": 1,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 45,
+      "name": "Phương trình vi phân",
+      "requiredRoomType": 0,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 1,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 46,
+      "name": "Quản lí các hệ thống thông tin",
+      "requiredRoomType": 0,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 1,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 47,
+      "name": "Quản trị dự án công nghệ thông tin",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 48,
+      "name": "Quyền sở hữu trí tuệ",
+      "requiredRoomType": 0,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 49,
+      "name": "Thiết kế đa phương tiện và phát triển Web",
+      "requiredRoomType": 1,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 50,
+      "name": "Thiết kế và phát triển ứng dụng web",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 51,
+      "name": "Thiết kế và quản lí Web",
+      "requiredRoomType": 1,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 52,
+      "name": "Thống kê kinh tế",
+      "requiredRoomType": 1,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 53,
+      "name": "Toán cao cấp",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 54,
+      "name": "Toán kinh tế",
+      "requiredRoomType": 0,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 55,
+      "name": "Toán rời rạc",
+      "requiredRoomType": 0,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 56,
+      "name": "Tối ưu hóa ứng dụng",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 57,
+      "name": "Trí tuệ nhân tạo",
+      "requiredRoomType": 1,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 58,
+      "name": "Vật lí cho Tin học và Kĩ thuật máy tính",
+      "requiredRoomType": 1,
+      "courseType": 0,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    },
+    {
+      "id": 59,
+      "name": "Vật lí đại cương",
+      "requiredRoomType": 0,
+      "courseType": 1,
+      "sessionsPerWeek": 1,
+      "deliveryMode": 0,
+      "sessionsPerSession": 3
+    }
+  ],
+  "studentGroups": [
+    {
+      "id": 1,
+      "name": "THKTM-Y2",
+      "size": 40,
+      "majorId": 1,
+      "year": 2
+    },
+    {
+      "id": 2,
+      "name": "THKTM-Y3",
+      "size": 40,
+      "majorId": 1,
+      "year": 2
+    },
+    {
+      "id": 3,
+      "name": "THKTM-Y4",
+      "size": 40,
+      "majorId": 1,
+      "year": 2
+    },
+    {
+      "id": 4,
+      "name": "PTDLKD-Y2",
+      "size": 40,
+      "majorId": 2,
+      "year": 2
+    },
+    {
+      "id": 5,
+      "name": "PTDLKD-Y3",
+      "size": 40,
+      "majorId": 2,
+      "year": 2
+    },
+    {
+      "id": 6,
+      "name": "PTDLKD-Y4",
+      "size": 40,
+      "majorId": 2,
+      "year": 2
+    },
+    {
+      "id": 7,
+      "name": "HTTTQL-Y2",
+      "size": 40,
+      "majorId": 3,
+      "year": 2
+    },
+    {
+      "id": 8,
+      "name": "HTTTQL-Y3",
+      "size": 40,
+      "majorId": 3,
+      "year": 2
+    },
+    {
+      "id": 9,
+      "name": "HTTTQL-Y4",
+      "size": 40,
+      "majorId": 3,
+      "year": 2
+    },
+    {
+      "id": 10,
+      "name": "TDHVT-Y2",
+      "size": 40,
+      "majorId": 4,
+      "year": 2
+    },
+    {
+      "id": 11,
+      "name": "TDHVT-Y3",
+      "size": 40,
+      "majorId": 4,
+      "year": 2
+    },
+    {
+      "id": 12,
+      "name": "TDHVT-Y4",
+      "size": 40,
+      "majorId": 4,
+      "year": 2
+    }
+  ],
+  "timeSlots": [
+    {
+      "id": 1,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "07:50:00"
+    },
+    {
+      "id": 2,
+      "dayOfWeek": 1,
+      "startTime": "07:55:00",
+      "endTime": "08:45:00"
+    },
+    {
+      "id": 3,
+      "dayOfWeek": 1,
+      "startTime": "08:50:00",
+      "endTime": "09:40:00"
+    },
+    {
+      "id": 4,
+      "dayOfWeek": 1,
+      "startTime": "09:50:00",
+      "endTime": "10:40:00"
+    },
+    {
+      "id": 5,
+      "dayOfWeek": 1,
+      "startTime": "10:45:00",
+      "endTime": "11:35:00"
+    },
+    {
+      "id": 6,
+      "dayOfWeek": 1,
+      "startTime": "11:40:00",
+      "endTime": "12:30:00"
+    },
+    {
+      "id": 7,
+      "dayOfWeek": 1,
+      "startTime": "13:00:00",
+      "endTime": "13:50:00"
+    },
+    {
+      "id": 8,
+      "dayOfWeek": 1,
+      "startTime": "13:55:00",
+      "endTime": "14:45:00"
+    },
+    {
+      "id": 9,
+      "dayOfWeek": 1,
+      "startTime": "14:50:00",
+      "endTime": "15:40:00"
+    },
+    {
+      "id": 10,
+      "dayOfWeek": 1,
+      "startTime": "15:50:00",
+      "endTime": "16:40:00"
+    },
+    {
+      "id": 11,
+      "dayOfWeek": 1,
+      "startTime": "16:45:00",
+      "endTime": "17:35:00"
+    },
+    {
+      "id": 12,
+      "dayOfWeek": 1,
+      "startTime": "17:40:00",
+      "endTime": "18:30:00"
+    },
+    {
+      "id": 13,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "07:50:00"
+    },
+    {
+      "id": 14,
+      "dayOfWeek": 2,
+      "startTime": "07:55:00",
+      "endTime": "08:45:00"
+    },
+    {
+      "id": 15,
+      "dayOfWeek": 2,
+      "startTime": "08:50:00",
+      "endTime": "09:40:00"
+    },
+    {
+      "id": 16,
+      "dayOfWeek": 2,
+      "startTime": "09:50:00",
+      "endTime": "10:40:00"
+    },
+    {
+      "id": 17,
+      "dayOfWeek": 2,
+      "startTime": "10:45:00",
+      "endTime": "11:35:00"
+    },
+    {
+      "id": 18,
+      "dayOfWeek": 2,
+      "startTime": "11:40:00",
+      "endTime": "12:30:00"
+    },
+    {
+      "id": 19,
+      "dayOfWeek": 2,
+      "startTime": "13:00:00",
+      "endTime": "13:50:00"
+    },
+    {
+      "id": 20,
+      "dayOfWeek": 2,
+      "startTime": "13:55:00",
+      "endTime": "14:45:00"
+    },
+    {
+      "id": 21,
+      "dayOfWeek": 2,
+      "startTime": "14:50:00",
+      "endTime": "15:40:00"
+    },
+    {
+      "id": 22,
+      "dayOfWeek": 2,
+      "startTime": "15:50:00",
+      "endTime": "16:40:00"
+    },
+    {
+      "id": 23,
+      "dayOfWeek": 2,
+      "startTime": "16:45:00",
+      "endTime": "17:35:00"
+    },
+    {
+      "id": 24,
+      "dayOfWeek": 2,
+      "startTime": "17:40:00",
+      "endTime": "18:30:00"
+    },
+    {
+      "id": 25,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "07:50:00"
+    },
+    {
+      "id": 26,
+      "dayOfWeek": 3,
+      "startTime": "07:55:00",
+      "endTime": "08:45:00"
+    },
+    {
+      "id": 27,
+      "dayOfWeek": 3,
+      "startTime": "08:50:00",
+      "endTime": "09:40:00"
+    },
+    {
+      "id": 28,
+      "dayOfWeek": 3,
+      "startTime": "09:50:00",
+      "endTime": "10:40:00"
+    },
+    {
+      "id": 29,
+      "dayOfWeek": 3,
+      "startTime": "10:45:00",
+      "endTime": "11:35:00"
+    },
+    {
+      "id": 30,
+      "dayOfWeek": 3,
+      "startTime": "11:40:00",
+      "endTime": "12:30:00"
+    },
+    {
+      "id": 31,
+      "dayOfWeek": 3,
+      "startTime": "13:00:00",
+      "endTime": "13:50:00"
+    },
+    {
+      "id": 32,
+      "dayOfWeek": 3,
+      "startTime": "13:55:00",
+      "endTime": "14:45:00"
+    },
+    {
+      "id": 33,
+      "dayOfWeek": 3,
+      "startTime": "14:50:00",
+      "endTime": "15:40:00"
+    },
+    {
+      "id": 34,
+      "dayOfWeek": 3,
+      "startTime": "15:50:00",
+      "endTime": "16:40:00"
+    },
+    {
+      "id": 35,
+      "dayOfWeek": 3,
+      "startTime": "16:45:00",
+      "endTime": "17:35:00"
+    },
+    {
+      "id": 36,
+      "dayOfWeek": 3,
+      "startTime": "17:40:00",
+      "endTime": "18:30:00"
+    },
+    {
+      "id": 37,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "07:50:00"
+    },
+    {
+      "id": 38,
+      "dayOfWeek": 4,
+      "startTime": "07:55:00",
+      "endTime": "08:45:00"
+    },
+    {
+      "id": 39,
+      "dayOfWeek": 4,
+      "startTime": "08:50:00",
+      "endTime": "09:40:00"
+    },
+    {
+      "id": 40,
+      "dayOfWeek": 4,
+      "startTime": "09:50:00",
+      "endTime": "10:40:00"
+    },
+    {
+      "id": 41,
+      "dayOfWeek": 4,
+      "startTime": "10:45:00",
+      "endTime": "11:35:00"
+    },
+    {
+      "id": 42,
+      "dayOfWeek": 4,
+      "startTime": "11:40:00",
+      "endTime": "12:30:00"
+    },
+    {
+      "id": 43,
+      "dayOfWeek": 4,
+      "startTime": "13:00:00",
+      "endTime": "13:50:00"
+    },
+    {
+      "id": 44,
+      "dayOfWeek": 4,
+      "startTime": "13:55:00",
+      "endTime": "14:45:00"
+    },
+    {
+      "id": 45,
+      "dayOfWeek": 4,
+      "startTime": "14:50:00",
+      "endTime": "15:40:00"
+    },
+    {
+      "id": 46,
+      "dayOfWeek": 4,
+      "startTime": "15:50:00",
+      "endTime": "16:40:00"
+    },
+    {
+      "id": 47,
+      "dayOfWeek": 4,
+      "startTime": "16:45:00",
+      "endTime": "17:35:00"
+    },
+    {
+      "id": 48,
+      "dayOfWeek": 4,
+      "startTime": "17:40:00",
+      "endTime": "18:30:00"
+    },
+    {
+      "id": 49,
+      "dayOfWeek": 5,
+      "startTime": "07:00:00",
+      "endTime": "07:50:00"
+    },
+    {
+      "id": 50,
+      "dayOfWeek": 5,
+      "startTime": "07:55:00",
+      "endTime": "08:45:00"
+    },
+    {
+      "id": 51,
+      "dayOfWeek": 5,
+      "startTime": "08:50:00",
+      "endTime": "09:40:00"
+    },
+    {
+      "id": 52,
+      "dayOfWeek": 5,
+      "startTime": "09:50:00",
+      "endTime": "10:40:00"
+    },
+    {
+      "id": 53,
+      "dayOfWeek": 5,
+      "startTime": "10:45:00",
+      "endTime": "11:35:00"
+    },
+    {
+      "id": 54,
+      "dayOfWeek": 5,
+      "startTime": "11:40:00",
+      "endTime": "12:30:00"
+    },
+    {
+      "id": 55,
+      "dayOfWeek": 5,
+      "startTime": "13:00:00",
+      "endTime": "13:50:00"
+    },
+    {
+      "id": 56,
+      "dayOfWeek": 5,
+      "startTime": "13:55:00",
+      "endTime": "14:45:00"
+    },
+    {
+      "id": 57,
+      "dayOfWeek": 5,
+      "startTime": "14:50:00",
+      "endTime": "15:40:00"
+    },
+    {
+      "id": 58,
+      "dayOfWeek": 5,
+      "startTime": "15:50:00",
+      "endTime": "16:40:00"
+    },
+    {
+      "id": 59,
+      "dayOfWeek": 5,
+      "startTime": "16:45:00",
+      "endTime": "17:35:00"
+    },
+    {
+      "id": 60,
+      "dayOfWeek": 5,
+      "startTime": "17:40:00",
+      "endTime": "18:30:00"
+    },
+    {
+      "id": 61,
+      "dayOfWeek": 6,
+      "startTime": "07:00:00",
+      "endTime": "07:50:00"
+    },
+    {
+      "id": 62,
+      "dayOfWeek": 6,
+      "startTime": "07:55:00",
+      "endTime": "08:45:00"
+    },
+    {
+      "id": 63,
+      "dayOfWeek": 6,
+      "startTime": "08:50:00",
+      "endTime": "09:40:00"
+    },
+    {
+      "id": 64,
+      "dayOfWeek": 6,
+      "startTime": "09:50:00",
+      "endTime": "10:40:00"
+    },
+    {
+      "id": 65,
+      "dayOfWeek": 6,
+      "startTime": "10:45:00",
+      "endTime": "11:35:00"
+    },
+    {
+      "id": 66,
+      "dayOfWeek": 6,
+      "startTime": "11:40:00",
+      "endTime": "12:30:00"
+    },
+    {
+      "id": 67,
+      "dayOfWeek": 6,
+      "startTime": "13:00:00",
+      "endTime": "13:50:00"
+    },
+    {
+      "id": 68,
+      "dayOfWeek": 6,
+      "startTime": "13:55:00",
+      "endTime": "14:45:00"
+    },
+    {
+      "id": 69,
+      "dayOfWeek": 6,
+      "startTime": "14:50:00",
+      "endTime": "15:40:00"
+    },
+    {
+      "id": 70,
+      "dayOfWeek": 6,
+      "startTime": "15:50:00",
+      "endTime": "16:40:00"
+    },
+    {
+      "id": 71,
+      "dayOfWeek": 6,
+      "startTime": "16:45:00",
+      "endTime": "17:35:00"
+    },
+    {
+      "id": 72,
+      "dayOfWeek": 6,
+      "startTime": "17:40:00",
+      "endTime": "18:30:00"
+    }
+  ],
+  "courseSections": [
+    {
+      "id": 1,
+      "courseId": 1,
+      "StudentGroupsId": [
+        8
+      ],
+      "sectionTeachers": [
+        {
+          "id": 1,
+          "courseSectionId": 1,
+          "teacherId": 1,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "courseId": 1,
+      "StudentGroupsId": [
+        8
+      ],
+      "sectionTeachers": [
+        {
+          "id": 2,
+          "courseSectionId": 2,
+          "teacherId": 1,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "courseId": 1,
+      "StudentGroupsId": [
+        8
+      ],
+      "sectionTeachers": [
+        {
+          "id": 3,
+          "courseSectionId": 3,
+          "teacherId": 2,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "courseId": 2,
+      "StudentGroupsId": [
+        6
+      ],
+      "sectionTeachers": [
+        {
+          "id": 4,
+          "courseSectionId": 4,
+          "teacherId": 3,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "courseId": 3,
+      "StudentGroupsId": [
+        7
+      ],
+      "sectionTeachers": [
+        {
+          "id": 5,
+          "courseSectionId": 5,
+          "teacherId": 4,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "courseId": 4,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 6,
+          "courseSectionId": 6,
+          "teacherId": 5,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "courseId": 4,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 7,
+          "courseSectionId": 7,
+          "teacherId": 5,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "courseId": 4,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 8,
+          "courseSectionId": 8,
+          "teacherId": 5,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "courseId": 5,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 9,
+          "courseSectionId": 9,
+          "teacherId": 6,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "courseId": 6,
+      "StudentGroupsId": [
+        8
+      ],
+      "sectionTeachers": [
+        {
+          "id": 10,
+          "courseSectionId": 10,
+          "teacherId": 6,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "courseId": 6,
+      "StudentGroupsId": [
+        8
+      ],
+      "sectionTeachers": [
+        {
+          "id": 11,
+          "courseSectionId": 11,
+          "teacherId": 7,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "courseId": 6,
+      "StudentGroupsId": [
+        8
+      ],
+      "sectionTeachers": [
+        {
+          "id": 12,
+          "courseSectionId": 12,
+          "teacherId": 7,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "courseId": 7,
+      "StudentGroupsId": [
+        7
+      ],
+      "sectionTeachers": [
+        {
+          "id": 13,
+          "courseSectionId": 13,
+          "teacherId": 8,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "courseId": 7,
+      "StudentGroupsId": [
+        7
+      ],
+      "sectionTeachers": [
+        {
+          "id": 14,
+          "courseSectionId": 14,
+          "teacherId": 8,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "courseId": 7,
+      "StudentGroupsId": [
+        7
+      ],
+      "sectionTeachers": [
+        {
+          "id": 15,
+          "courseSectionId": 15,
+          "teacherId": 8,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "courseId": 8,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 16,
+          "courseSectionId": 16,
+          "teacherId": 9,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "courseId": 9,
+      "StudentGroupsId": [
+        5
+      ],
+      "sectionTeachers": [
+        {
+          "id": 17,
+          "courseSectionId": 17,
+          "teacherId": 10,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "courseId": 9,
+      "StudentGroupsId": [
+        5
+      ],
+      "sectionTeachers": [
+        {
+          "id": 18,
+          "courseSectionId": 18,
+          "teacherId": 10,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "courseId": 9,
+      "StudentGroupsId": [
+        5
+      ],
+      "sectionTeachers": [
+        {
+          "id": 19,
+          "courseSectionId": 19,
+          "teacherId": 11,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "courseId": 9,
+      "StudentGroupsId": [
+        5
+      ],
+      "sectionTeachers": [
+        {
+          "id": 20,
+          "courseSectionId": 20,
+          "teacherId": 11,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "courseId": 9,
+      "StudentGroupsId": [
+        5
+      ],
+      "sectionTeachers": [
+        {
+          "id": 21,
+          "courseSectionId": 21,
+          "teacherId": 12,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "courseId": 9,
+      "StudentGroupsId": [
+        5
+      ],
+      "sectionTeachers": [
+        {
+          "id": 22,
+          "courseSectionId": 22,
+          "teacherId": 12,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "courseId": 9,
+      "StudentGroupsId": [
+        5
+      ],
+      "sectionTeachers": [
+        {
+          "id": 23,
+          "courseSectionId": 23,
+          "teacherId": 10,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "courseId": 9,
+      "StudentGroupsId": [
+        5
+      ],
+      "sectionTeachers": [
+        {
+          "id": 24,
+          "courseSectionId": 24,
+          "teacherId": 10,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "courseId": 10,
+      "StudentGroupsId": [
+        5
+      ],
+      "sectionTeachers": [
+        {
+          "id": 25,
+          "courseSectionId": 25,
+          "teacherId": 13,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "courseId": 10,
+      "StudentGroupsId": [
+        5
+      ],
+      "sectionTeachers": [
+        {
+          "id": 26,
+          "courseSectionId": 26,
+          "teacherId": 13,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "courseId": 11,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 27,
+          "courseSectionId": 27,
+          "teacherId": 14,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "courseId": 12,
+      "StudentGroupsId": [
+        6
+      ],
+      "sectionTeachers": [
+        {
+          "id": 28,
+          "courseSectionId": 28,
+          "teacherId": 15,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "courseId": 12,
+      "StudentGroupsId": [
+        6
+      ],
+      "sectionTeachers": [
+        {
+          "id": 29,
+          "courseSectionId": 29,
+          "teacherId": 15,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "courseId": 12,
+      "StudentGroupsId": [
+        6
+      ],
+      "sectionTeachers": [
+        {
+          "id": 30,
+          "courseSectionId": 30,
+          "teacherId": 16,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "courseId": 12,
+      "StudentGroupsId": [
+        4
+      ],
+      "sectionTeachers": [
+        {
+          "id": 31,
+          "courseSectionId": 31,
+          "teacherId": 16,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "courseId": 12,
+      "StudentGroupsId": [
+        4
+      ],
+      "sectionTeachers": [
+        {
+          "id": 32,
+          "courseSectionId": 32,
+          "teacherId": 17,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "courseId": 12,
+      "StudentGroupsId": [
+        4
+      ],
+      "sectionTeachers": [
+        {
+          "id": 33,
+          "courseSectionId": 33,
+          "teacherId": 17,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "courseId": 12,
+      "StudentGroupsId": [
+        4
+      ],
+      "sectionTeachers": [
+        {
+          "id": 34,
+          "courseSectionId": 34,
+          "teacherId": 18,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "courseId": 13,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 35,
+          "courseSectionId": 35,
+          "teacherId": 2,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "courseId": 14,
+      "StudentGroupsId": [
+        7
+      ],
+      "sectionTeachers": [
+        {
+          "id": 36,
+          "courseSectionId": 36,
+          "teacherId": 18,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "courseId": 14,
+      "StudentGroupsId": [
+        7
+      ],
+      "sectionTeachers": [
+        {
+          "id": 37,
+          "courseSectionId": 37,
+          "teacherId": 18,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "courseId": 15,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 38,
+          "courseSectionId": 38,
+          "teacherId": 19,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "courseId": 15,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 39,
+          "courseSectionId": 39,
+          "teacherId": 19,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "courseId": 16,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 40,
+          "courseSectionId": 40,
+          "teacherId": 4,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "courseId": 17,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 41,
+          "courseSectionId": 41,
+          "teacherId": 20,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "courseId": 17,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 42,
+          "courseSectionId": 42,
+          "teacherId": 20,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "courseId": 18,
+      "StudentGroupsId": [
+        8
+      ],
+      "sectionTeachers": [
+        {
+          "id": 43,
+          "courseSectionId": 43,
+          "teacherId": 21,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "courseId": 19,
+      "StudentGroupsId": [
+        7
+      ],
+      "sectionTeachers": [
+        {
+          "id": 44,
+          "courseSectionId": 44,
+          "teacherId": 22,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "courseId": 19,
+      "StudentGroupsId": [
+        7
+      ],
+      "sectionTeachers": [
+        {
+          "id": 45,
+          "courseSectionId": 45,
+          "teacherId": 22,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "courseId": 19,
+      "StudentGroupsId": [
+        7
+      ],
+      "sectionTeachers": [
+        {
+          "id": 46,
+          "courseSectionId": 46,
+          "teacherId": 9,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "courseId": 19,
+      "StudentGroupsId": [
+        7
+      ],
+      "sectionTeachers": [
+        {
+          "id": 47,
+          "courseSectionId": 47,
+          "teacherId": 9,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "courseId": 19,
+      "StudentGroupsId": [
+        7
+      ],
+      "sectionTeachers": [
+        {
+          "id": 48,
+          "courseSectionId": 48,
+          "teacherId": 23,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "courseId": 19,
+      "StudentGroupsId": [
+        7
+      ],
+      "sectionTeachers": [
+        {
+          "id": 49,
+          "courseSectionId": 49,
+          "teacherId": 23,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "courseId": 20,
+      "StudentGroupsId": [
+        4
+      ],
+      "sectionTeachers": [
+        {
+          "id": 50,
+          "courseSectionId": 50,
+          "teacherId": 24,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "courseId": 20,
+      "StudentGroupsId": [
+        4
+      ],
+      "sectionTeachers": [
+        {
+          "id": 51,
+          "courseSectionId": 51,
+          "teacherId": 24,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "courseId": 20,
+      "StudentGroupsId": [
+        4
+      ],
+      "sectionTeachers": [
+        {
+          "id": 52,
+          "courseSectionId": 52,
+          "teacherId": 25,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "courseId": 20,
+      "StudentGroupsId": [
+        4
+      ],
+      "sectionTeachers": [
+        {
+          "id": 53,
+          "courseSectionId": 53,
+          "teacherId": 25,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "courseId": 21,
+      "StudentGroupsId": [
+        8
+      ],
+      "sectionTeachers": [
+        {
+          "id": 54,
+          "courseSectionId": 54,
+          "teacherId": 26,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "courseId": 22,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 55,
+          "courseSectionId": 55,
+          "teacherId": 14,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "courseId": 23,
+      "StudentGroupsId": [
+        4
+      ],
+      "sectionTeachers": [
+        {
+          "id": 56,
+          "courseSectionId": 56,
+          "teacherId": 9,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "courseId": 24,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 57,
+          "courseSectionId": 57,
+          "teacherId": 27,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "courseId": 24,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 58,
+          "courseSectionId": 58,
+          "teacherId": 27,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "courseId": 25,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 59,
+          "courseSectionId": 59,
+          "teacherId": 28,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "courseId": 26,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 60,
+          "courseSectionId": 60,
+          "teacherId": 17,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "courseId": 26,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 61,
+          "courseSectionId": 61,
+          "teacherId": 17,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "courseId": 26,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 62,
+          "courseSectionId": 62,
+          "teacherId": 17,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "courseId": 26,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 63,
+          "courseSectionId": 63,
+          "teacherId": 17,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "courseId": 26,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 64,
+          "courseSectionId": 64,
+          "teacherId": 17,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "courseId": 27,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 65,
+          "courseSectionId": 65,
+          "teacherId": 29,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "courseId": 27,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 66,
+          "courseSectionId": 66,
+          "teacherId": 29,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "courseId": 27,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 67,
+          "courseSectionId": 67,
+          "teacherId": 30,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "courseId": 27,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 68,
+          "courseSectionId": 68,
+          "teacherId": 30,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "courseId": 27,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 69,
+          "courseSectionId": 69,
+          "teacherId": 31,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "courseId": 27,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 70,
+          "courseSectionId": 70,
+          "teacherId": 31,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "courseId": 27,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 71,
+          "courseSectionId": 71,
+          "teacherId": 31,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "courseId": 27,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 72,
+          "courseSectionId": 72,
+          "teacherId": 31,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "courseId": 28,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 73,
+          "courseSectionId": 73,
+          "teacherId": 32,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "courseId": 28,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 74,
+          "courseSectionId": 74,
+          "teacherId": 32,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "courseId": 28,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 75,
+          "courseSectionId": 75,
+          "teacherId": 32,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "courseId": 28,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 76,
+          "courseSectionId": 76,
+          "teacherId": 33,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "courseId": 29,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 77,
+          "courseSectionId": 77,
+          "teacherId": 33,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "courseId": 30,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 78,
+          "courseSectionId": 78,
+          "teacherId": 34,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "courseId": 30,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 79,
+          "courseSectionId": 79,
+          "teacherId": 34,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "courseId": 31,
+      "StudentGroupsId": [
+        8
+      ],
+      "sectionTeachers": [
+        {
+          "id": 80,
+          "courseSectionId": 80,
+          "teacherId": 35,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "courseId": 31,
+      "StudentGroupsId": [
+        8
+      ],
+      "sectionTeachers": [
+        {
+          "id": 81,
+          "courseSectionId": 81,
+          "teacherId": 36,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "courseId": 31,
+      "StudentGroupsId": [
+        8
+      ],
+      "sectionTeachers": [
+        {
+          "id": 82,
+          "courseSectionId": 82,
+          "teacherId": 36,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "courseId": 32,
+      "StudentGroupsId": [
+        4
+      ],
+      "sectionTeachers": [
+        {
+          "id": 83,
+          "courseSectionId": 83,
+          "teacherId": 37,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "courseId": 32,
+      "StudentGroupsId": [
+        4
+      ],
+      "sectionTeachers": [
+        {
+          "id": 84,
+          "courseSectionId": 84,
+          "teacherId": 37,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "courseId": 33,
+      "StudentGroupsId": [
+        4
+      ],
+      "sectionTeachers": [
+        {
+          "id": 85,
+          "courseSectionId": 85,
+          "teacherId": 38,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "courseId": 33,
+      "StudentGroupsId": [
+        4
+      ],
+      "sectionTeachers": [
+        {
+          "id": 86,
+          "courseSectionId": 86,
+          "teacherId": 38,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "courseId": 33,
+      "StudentGroupsId": [
+        4
+      ],
+      "sectionTeachers": [
+        {
+          "id": 87,
+          "courseSectionId": 87,
+          "teacherId": 39,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "courseId": 33,
+      "StudentGroupsId": [
+        4
+      ],
+      "sectionTeachers": [
+        {
+          "id": 88,
+          "courseSectionId": 88,
+          "teacherId": 39,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "courseId": 33,
+      "StudentGroupsId": [
+        4
+      ],
+      "sectionTeachers": [
+        {
+          "id": 89,
+          "courseSectionId": 89,
+          "teacherId": 38,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "courseId": 33,
+      "StudentGroupsId": [
+        4
+      ],
+      "sectionTeachers": [
+        {
+          "id": 90,
+          "courseSectionId": 90,
+          "teacherId": 38,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "courseId": 33,
+      "StudentGroupsId": [
+        6
+      ],
+      "sectionTeachers": [
+        {
+          "id": 91,
+          "courseSectionId": 91,
+          "teacherId": 40,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "courseId": 33,
+      "StudentGroupsId": [
+        6
+      ],
+      "sectionTeachers": [
+        {
+          "id": 92,
+          "courseSectionId": 92,
+          "teacherId": 40,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "courseId": 34,
+      "StudentGroupsId": [
+        8
+      ],
+      "sectionTeachers": [
+        {
+          "id": 93,
+          "courseSectionId": 93,
+          "teacherId": 41,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "courseId": 35,
+      "StudentGroupsId": [
+        6
+      ],
+      "sectionTeachers": [
+        {
+          "id": 94,
+          "courseSectionId": 94,
+          "teacherId": 24,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "courseId": 35,
+      "StudentGroupsId": [
+        6
+      ],
+      "sectionTeachers": [
+        {
+          "id": 95,
+          "courseSectionId": 95,
+          "teacherId": 24,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "courseId": 35,
+      "StudentGroupsId": [
+        6
+      ],
+      "sectionTeachers": [
+        {
+          "id": 96,
+          "courseSectionId": 96,
+          "teacherId": 42,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "courseId": 35,
+      "StudentGroupsId": [
+        6
+      ],
+      "sectionTeachers": [
+        {
+          "id": 97,
+          "courseSectionId": 97,
+          "teacherId": 42,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "courseId": 35,
+      "StudentGroupsId": [
+        6
+      ],
+      "sectionTeachers": [
+        {
+          "id": 98,
+          "courseSectionId": 98,
+          "teacherId": 43,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "courseId": 35,
+      "StudentGroupsId": [
+        6
+      ],
+      "sectionTeachers": [
+        {
+          "id": 99,
+          "courseSectionId": 99,
+          "teacherId": 44,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "courseId": 35,
+      "StudentGroupsId": [
+        6
+      ],
+      "sectionTeachers": [
+        {
+          "id": 100,
+          "courseSectionId": 100,
+          "teacherId": 45,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "courseId": 35,
+      "StudentGroupsId": [
+        5
+      ],
+      "sectionTeachers": [
+        {
+          "id": 101,
+          "courseSectionId": 101,
+          "teacherId": 45,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "courseId": 36,
+      "StudentGroupsId": [
+        5
+      ],
+      "sectionTeachers": [
+        {
+          "id": 102,
+          "courseSectionId": 102,
+          "teacherId": 10,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "courseId": 37,
+      "StudentGroupsId": [
+        5
+      ],
+      "sectionTeachers": []
+    },
+    {
+      "id": 104,
+      "courseId": 37,
+      "StudentGroupsId": [
+        5
+      ],
+      "sectionTeachers": []
+    },
+    {
+      "id": 105,
+      "courseId": 38,
+      "StudentGroupsId": [
+        6
+      ],
+      "sectionTeachers": [
+        {
+          "id": 103,
+          "courseSectionId": 105,
+          "teacherId": 3,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "courseId": 39,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 104,
+          "courseSectionId": 106,
+          "teacherId": 21,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "courseId": 40,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 105,
+          "courseSectionId": 107,
+          "teacherId": 46,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "courseId": 41,
+      "StudentGroupsId": [
+        5
+      ],
+      "sectionTeachers": [
+        {
+          "id": 106,
+          "courseSectionId": 108,
+          "teacherId": 47,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "courseId": 41,
+      "StudentGroupsId": [
+        5
+      ],
+      "sectionTeachers": [
+        {
+          "id": 107,
+          "courseSectionId": 109,
+          "teacherId": 47,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "courseId": 42,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 108,
+          "courseSectionId": 110,
+          "teacherId": 48,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "courseId": 42,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 109,
+          "courseSectionId": 111,
+          "teacherId": 48,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "courseId": 42,
+      "StudentGroupsId": [
+        3
+      ],
+      "sectionTeachers": [
+        {
+          "id": 110,
+          "courseSectionId": 112,
+          "teacherId": 48,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "courseId": 42,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 111,
+          "courseSectionId": 113,
+          "teacherId": 48,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "courseId": 42,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 112,
+          "courseSectionId": 114,
+          "teacherId": 48,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "courseId": 42,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 113,
+          "courseSectionId": 115,
+          "teacherId": 49,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "courseId": 42,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 114,
+          "courseSectionId": 116,
+          "teacherId": 49,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "courseId": 42,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 115,
+          "courseSectionId": 117,
+          "teacherId": 50,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "courseId": 42,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 116,
+          "courseSectionId": 118,
+          "teacherId": 50,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "courseId": 43,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 117,
+          "courseSectionId": 119,
+          "teacherId": 51,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "courseId": 43,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 118,
+          "courseSectionId": 120,
+          "teacherId": 51,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "courseId": 43,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 119,
+          "courseSectionId": 121,
+          "teacherId": 51,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "courseId": 43,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 120,
+          "courseSectionId": 122,
+          "teacherId": 51,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "courseId": 44,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 121,
+          "courseSectionId": 123,
+          "teacherId": 34,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "courseId": 45,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 122,
+          "courseSectionId": 124,
+          "teacherId": 34,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "courseId": 46,
+      "StudentGroupsId": [
+        8
+      ],
+      "sectionTeachers": [
+        {
+          "id": 123,
+          "courseSectionId": 125,
+          "teacherId": 28,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "courseId": 47,
+      "StudentGroupsId": [
+        8
+      ],
+      "sectionTeachers": [
+        {
+          "id": 124,
+          "courseSectionId": 126,
+          "teacherId": 52,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "courseId": 47,
+      "StudentGroupsId": [
+        8
+      ],
+      "sectionTeachers": [
+        {
+          "id": 125,
+          "courseSectionId": 127,
+          "teacherId": 52,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "courseId": 47,
+      "StudentGroupsId": [
+        8
+      ],
+      "sectionTeachers": [
+        {
+          "id": 126,
+          "courseSectionId": 128,
+          "teacherId": 53,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "courseId": 47,
+      "StudentGroupsId": [
+        8
+      ],
+      "sectionTeachers": [
+        {
+          "id": 127,
+          "courseSectionId": 129,
+          "teacherId": 53,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "courseId": 48,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 128,
+          "courseSectionId": 130,
+          "teacherId": 54,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "courseId": 48,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 129,
+          "courseSectionId": 131,
+          "teacherId": 54,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "courseId": 49,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 130,
+          "courseSectionId": 132,
+          "teacherId": 55,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "courseId": 49,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 131,
+          "courseSectionId": 133,
+          "teacherId": 55,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "courseId": 49,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 132,
+          "courseSectionId": 134,
+          "teacherId": 56,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "courseId": 50,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 133,
+          "courseSectionId": 135,
+          "teacherId": 57,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "courseId": 50,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 134,
+          "courseSectionId": 136,
+          "teacherId": 57,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "courseId": 50,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 135,
+          "courseSectionId": 137,
+          "teacherId": 57,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "courseId": 50,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 136,
+          "courseSectionId": 138,
+          "teacherId": 58,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "courseId": 50,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 137,
+          "courseSectionId": 139,
+          "teacherId": 58,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "courseId": 51,
+      "StudentGroupsId": [
+        7
+      ],
+      "sectionTeachers": [
+        {
+          "id": 138,
+          "courseSectionId": 140,
+          "teacherId": 59,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "courseId": 51,
+      "StudentGroupsId": [
+        7
+      ],
+      "sectionTeachers": [
+        {
+          "id": 139,
+          "courseSectionId": 141,
+          "teacherId": 56,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "courseId": 52,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 140,
+          "courseSectionId": 142,
+          "teacherId": 60,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "courseId": 52,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 141,
+          "courseSectionId": 143,
+          "teacherId": 60,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "courseId": 52,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 142,
+          "courseSectionId": 144,
+          "teacherId": 61,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "courseId": 52,
+      "StudentGroupsId": [
+        1
+      ],
+      "sectionTeachers": [
+        {
+          "id": 143,
+          "courseSectionId": 145,
+          "teacherId": 61,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "courseId": 53,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 144,
+          "courseSectionId": 146,
+          "teacherId": 62,
+          "sessionIndex": null,
+          "role": 1
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "courseId": 53,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 145,
+          "courseSectionId": 147,
+          "teacherId": 62,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "courseId": 53,
+      "StudentGroupsId": [
+        2
+      ],
+      "sectionTeachers": [
+        {
+          "id": 146,
+          "courseSectionId": 148,
+          "teacherId": 63,
+          "sessionIndex": null,
+          "role": 0
+        }
+      ]
+    }
+  ],
+  "curriculumEntries": [
+    {
+      "id": 1,
+      "majorName": "Hệ thống thông tin quản lí",
+      "courseName": "Blockchain và tiền kĩ thuật số",
+      "semester": 2
+    },
+    {
+      "id": 2,
+      "majorName": "Phân tích dữ liệu kinh doanh",
+      "courseName": "Các chủ đề nâng cao trong khoa học dữ liệu",
+      "semester": 2
+    },
+    {
+      "id": 3,
+      "majorName": "Hệ thống thông tin quản lí",
+      "courseName": "Các công nghệ dựa trên nền công nghệ thông tin",
+      "semester": 2
+    },
+    {
+      "id": 4,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Các giải pháp kinh doanh cho doanh nghiệp",
+      "semester": 2
+    },
+    {
+      "id": 5,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Các hệ hỗ trợ ra quyết định",
+      "semester": 2
+    },
+    {
+      "id": 6,
+      "majorName": "Hệ thống thông tin quản lí",
+      "courseName": "Các hệ thống thông tin doanh nghiệp",
+      "semester": 2
+    },
+    {
+      "id": 7,
+      "majorName": "Hệ thống thông tin quản lí",
+      "courseName": "Các phương pháp định lượng trong quản lí",
+      "semester": 2
+    },
+    {
+      "id": 8,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Các quy trình và công nghệ ngân hàng bán lẻ",
+      "semester": 2
+    },
+    {
+      "id": 9,
+      "majorName": "Phân tích dữ liệu kinh doanh",
+      "courseName": "Cấu trúc dữ liệu và giải thuật",
+      "semester": 2
+    },
+    {
+      "id": 10,
+      "majorName": "Phân tích dữ liệu kinh doanh",
+      "courseName": "Chuẩn bị dữ liệu và trực quan hoá",
+      "semester": 2
+    },
+    {
+      "id": 11,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Chuyển đổi số",
+      "semester": 2
+    },
+    {
+      "id": 12,
+      "majorName": "Phân tích dữ liệu kinh doanh",
+      "courseName": "Cơ sở dữ liệu",
+      "semester": 2
+    },
+    {
+      "id": 13,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Công nghệ chuỗi khối cho các dự án tài chính",
+      "semester": 2
+    },
+    {
+      "id": 14,
+      "majorName": "Hệ thống thông tin quản lí",
+      "courseName": "Đổi mới công nghệ thông tin và kinh doanh",
+      "semester": 2
+    },
+    {
+      "id": 15,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Dự án I",
+      "semester": 2
+    },
+    {
+      "id": 16,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Dự án II",
+      "semester": 2
+    },
+    {
+      "id": 17,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Giải tích 2",
+      "semester": 2
+    },
+    {
+      "id": 18,
+      "majorName": "Hệ thống thông tin quản lí",
+      "courseName": "Hệ thống hoạch định nguồn lực doanh nghiệp",
+      "semester": 2
+    },
+    {
+      "id": 19,
+      "majorName": "Hệ thống thông tin quản lí",
+      "courseName": "Hệ thống thông tin và các quy trình kinh doanh",
+      "semester": 2
+    },
+    {
+      "id": 20,
+      "majorName": "Phân tích dữ liệu kinh doanh",
+      "courseName": "Học máy",
+      "semester": 2
+    },
+    {
+      "id": 21,
+      "majorName": "Hệ thống thông tin quản lí",
+      "courseName": "Khoa học Quản lí",
+      "semester": 2
+    },
+    {
+      "id": 22,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Kĩ năng số và đổi mới sáng tạo",
+      "semester": 2
+    },
+    {
+      "id": 23,
+      "majorName": "Phân tích dữ liệu kinh doanh",
+      "courseName": "Kinh doanh thông minh và kho dữ liệu",
+      "semester": 2
+    },
+    {
+      "id": 24,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Kinh tế lượng",
+      "semester": 2
+    },
+    {
+      "id": 25,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Lập trình Java",
+      "semester": 2
+    },
+    {
+      "id": 26,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Lập trình Python cho kinh doanh số",
+      "semester": 2
+    },
+    {
+      "id": 27,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Lí thuyết xác suất và thống kê toán",
+      "semester": 2
+    },
+    {
+      "id": 28,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Lí thuyết xác suất và thống kê toán (cho kĩ thuật)",
+      "semester": 2
+    },
+    {
+      "id": 29,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Lí thuyết xác suất và thống kê toán cho kĩ thuật",
+      "semester": 2
+    },
+    {
+      "id": 30,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Logic học đại cương",
+      "semester": 2
+    },
+    {
+      "id": 31,
+      "majorName": "Hệ thống thông tin quản lí",
+      "courseName": "Mô hình hóa và thiết kế các hệ thống thông tin",
+      "semester": 2
+    },
+    {
+      "id": 32,
+      "majorName": "Phân tích dữ liệu kinh doanh",
+      "courseName": "Nghiên cứu và phân tích dữ liệu trong kinh doanh số",
+      "semester": 2
+    },
+    {
+      "id": 33,
+      "majorName": "Phân tích dữ liệu kinh doanh",
+      "courseName": "Ngôn ngữ lập trình cho Khoa học dữ liệu",
+      "semester": 2
+    },
+    {
+      "id": 34,
+      "majorName": "Hệ thống thông tin quản lí",
+      "courseName": "Nhập môn Hệ thống thông tin quản lí",
+      "semester": 2
+    },
+    {
+      "id": 35,
+      "majorName": "Phân tích dữ liệu kinh doanh",
+      "courseName": "Nhập môn Khoa học dữ liệu",
+      "semester": 2
+    },
+    {
+      "id": 36,
+      "majorName": "Phân tích dữ liệu kinh doanh",
+      "courseName": "Nhập môn phân tích dữ liệu kinh doanh",
+      "semester": 2
+    },
+    {
+      "id": 37,
+      "majorName": "Phân tích dữ liệu kinh doanh",
+      "courseName": "Phân tích dữ liệu lớn",
+      "semester": 2
+    },
+    {
+      "id": 38,
+      "majorName": "Phân tích dữ liệu kinh doanh",
+      "courseName": "Phân tích dữ liệu nâng cao",
+      "semester": 2
+    },
+    {
+      "id": 39,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Phân tích quy trình kinh doanh",
+      "semester": 2
+    },
+    {
+      "id": 40,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Phát triển bản thân và tính chuyên nghiệp",
+      "semester": 2
+    },
+    {
+      "id": 41,
+      "majorName": "Phân tích dữ liệu kinh doanh",
+      "courseName": "Phát triển cơ sở dữ liệu nâng cao",
+      "semester": 2
+    },
+    {
+      "id": 42,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Phương pháp nghiên cứu cho Khoa học tự nhiên và Công nghệ",
+      "semester": 2
+    },
+    {
+      "id": 43,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Phương pháp số",
+      "semester": 2
+    },
+    {
+      "id": 44,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Phương trình đạo hàm riêng",
+      "semester": 2
+    },
+    {
+      "id": 45,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Phương trình vi phân",
+      "semester": 2
+    },
+    {
+      "id": 46,
+      "majorName": "Hệ thống thông tin quản lí",
+      "courseName": "Quản lí các hệ thống thông tin",
+      "semester": 2
+    },
+    {
+      "id": 47,
+      "majorName": "Hệ thống thông tin quản lí",
+      "courseName": "Quản trị dự án công nghệ thông tin",
+      "semester": 2
+    },
+    {
+      "id": 48,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Quyền sở hữu trí tuệ",
+      "semester": 2
+    },
+    {
+      "id": 49,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Thiết kế đa phương tiện và phát triển Web",
+      "semester": 2
+    },
+    {
+      "id": 50,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Thiết kế và phát triển ứng dụng web",
+      "semester": 2
+    },
+    {
+      "id": 51,
+      "majorName": "Hệ thống thông tin quản lí",
+      "courseName": "Thiết kế và quản lí Web",
+      "semester": 2
+    },
+    {
+      "id": 52,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Thống kê kinh tế",
+      "semester": 2
+    },
+    {
+      "id": 53,
+      "majorName": "Tin học và Kĩ thuật máy tính",
+      "courseName": "Toán cao cấp",
+      "semester": 2
+    }
+  ],
+  "availableWindows": [
+    {
+      "id": 1,
+      "entityType": 0,
+      "entityId": 1,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 2,
+      "entityType": 0,
+      "entityId": 1,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 3,
+      "entityType": 0,
+      "entityId": 2,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 4,
+      "entityType": 0,
+      "entityId": 3,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "12:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 5,
+      "entityType": 0,
+      "entityId": 4,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "12:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 6,
+      "entityType": 0,
+      "entityId": 5,
+      "dayOfWeek": 2,
+      "startTime": "13:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 7,
+      "entityType": 0,
+      "entityId": 5,
+      "dayOfWeek": 2,
+      "startTime": "13:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 8,
+      "entityType": 0,
+      "entityId": 5,
+      "dayOfWeek": 2,
+      "startTime": "13:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 9,
+      "entityType": 0,
+      "entityId": 6,
+      "dayOfWeek": 5,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 10,
+      "entityType": 0,
+      "entityId": 6,
+      "dayOfWeek": 5,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 11,
+      "entityType": 0,
+      "entityId": 7,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 12,
+      "entityType": 0,
+      "entityId": 7,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 13,
+      "entityType": 0,
+      "entityId": 8,
+      "dayOfWeek": 2,
+      "startTime": "09:50:00",
+      "endTime": "15:40:00",
+      "isLocked": true
+    },
+    {
+      "id": 14,
+      "entityType": 0,
+      "entityId": 9,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "12:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 15,
+      "entityType": 0,
+      "entityId": 10,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 16,
+      "entityType": 0,
+      "entityId": 10,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 17,
+      "entityType": 0,
+      "entityId": 11,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 18,
+      "entityType": 0,
+      "entityId": 11,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 19,
+      "entityType": 0,
+      "entityId": 12,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 20,
+      "entityType": 0,
+      "entityId": 12,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 21,
+      "entityType": 0,
+      "entityId": 10,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 22,
+      "entityType": 0,
+      "entityId": 10,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 23,
+      "entityType": 0,
+      "entityId": 13,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 24,
+      "entityType": 0,
+      "entityId": 13,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 25,
+      "entityType": 0,
+      "entityId": 14,
+      "dayOfWeek": 6,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 26,
+      "entityType": 0,
+      "entityId": 15,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 27,
+      "entityType": 0,
+      "entityId": 15,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 28,
+      "entityType": 0,
+      "entityId": 16,
+      "dayOfWeek": 5,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 29,
+      "entityType": 0,
+      "entityId": 16,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 30,
+      "entityType": 0,
+      "entityId": 17,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 31,
+      "entityType": 0,
+      "entityId": 17,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 32,
+      "entityType": 0,
+      "entityId": 18,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 33,
+      "entityType": 0,
+      "entityId": 2,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 34,
+      "entityType": 0,
+      "entityId": 18,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 35,
+      "entityType": 0,
+      "entityId": 18,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 36,
+      "entityType": 0,
+      "entityId": 19,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 37,
+      "entityType": 0,
+      "entityId": 19,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 38,
+      "entityType": 0,
+      "entityId": 4,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "12:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 39,
+      "entityType": 0,
+      "entityId": 20,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 40,
+      "entityType": 0,
+      "entityId": 21,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "12:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 41,
+      "entityType": 0,
+      "entityId": 22,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 42,
+      "entityType": 0,
+      "entityId": 22,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 43,
+      "entityType": 0,
+      "entityId": 9,
+      "dayOfWeek": 2,
+      "startTime": "09:50:00",
+      "endTime": "12:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 44,
+      "entityType": 0,
+      "entityId": 9,
+      "dayOfWeek": 3,
+      "startTime": "09:50:00",
+      "endTime": "12:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 45,
+      "entityType": 0,
+      "entityId": 23,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 46,
+      "entityType": 0,
+      "entityId": 23,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 47,
+      "entityType": 0,
+      "entityId": 24,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 48,
+      "entityType": 0,
+      "entityId": 24,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 49,
+      "entityType": 0,
+      "entityId": 25,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 50,
+      "entityType": 0,
+      "entityId": 25,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 51,
+      "entityType": 0,
+      "entityId": 26,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 52,
+      "entityType": 0,
+      "entityId": 14,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 53,
+      "entityType": 0,
+      "entityId": 9,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "12:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 54,
+      "entityType": 0,
+      "entityId": 27,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 55,
+      "entityType": 0,
+      "entityId": 28,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 56,
+      "entityType": 0,
+      "entityId": 17,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 57,
+      "entityType": 0,
+      "entityId": 17,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 58,
+      "entityType": 0,
+      "entityId": 17,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 59,
+      "entityType": 0,
+      "entityId": 17,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 60,
+      "entityType": 0,
+      "entityId": 17,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 61,
+      "entityType": 0,
+      "entityId": 29,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 62,
+      "entityType": 0,
+      "entityId": 30,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 63,
+      "entityType": 0,
+      "entityId": 30,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 64,
+      "entityType": 0,
+      "entityId": 31,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 65,
+      "entityType": 0,
+      "entityId": 31,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 66,
+      "entityType": 0,
+      "entityId": 31,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 67,
+      "entityType": 0,
+      "entityId": 31,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 68,
+      "entityType": 0,
+      "entityId": 32,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 69,
+      "entityType": 0,
+      "entityId": 33,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 70,
+      "entityType": 0,
+      "entityId": 34,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 71,
+      "entityType": 0,
+      "entityId": 35,
+      "dayOfWeek": 2,
+      "startTime": "15:50:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 72,
+      "entityType": 0,
+      "entityId": 36,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 73,
+      "entityType": 0,
+      "entityId": 37,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 74,
+      "entityType": 0,
+      "entityId": 37,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 75,
+      "entityType": 0,
+      "entityId": 38,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 76,
+      "entityType": 0,
+      "entityId": 38,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 77,
+      "entityType": 0,
+      "entityId": 39,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 78,
+      "entityType": 0,
+      "entityId": 39,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 79,
+      "entityType": 0,
+      "entityId": 38,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 80,
+      "entityType": 0,
+      "entityId": 38,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 81,
+      "entityType": 0,
+      "entityId": 40,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 82,
+      "entityType": 0,
+      "entityId": 40,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 83,
+      "entityType": 0,
+      "entityId": 41,
+      "dayOfWeek": 5,
+      "startTime": "07:00:00",
+      "endTime": "12:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 84,
+      "entityType": 0,
+      "entityId": 24,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 85,
+      "entityType": 0,
+      "entityId": 24,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 86,
+      "entityType": 0,
+      "entityId": 42,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 87,
+      "entityType": 0,
+      "entityId": 42,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 88,
+      "entityType": 0,
+      "entityId": 43,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 89,
+      "entityType": 0,
+      "entityId": 44,
+      "dayOfWeek": 5,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 90,
+      "entityType": 0,
+      "entityId": 45,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 91,
+      "entityType": 0,
+      "entityId": 45,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 92,
+      "entityType": 0,
+      "entityId": 10,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 93,
+      "entityType": 0,
+      "entityId": 3,
+      "dayOfWeek": 2,
+      "startTime": "09:50:00",
+      "endTime": "12:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 94,
+      "entityType": 0,
+      "entityId": 21,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "12:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 95,
+      "entityType": 0,
+      "entityId": 46,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 96,
+      "entityType": 0,
+      "entityId": 47,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 97,
+      "entityType": 0,
+      "entityId": 47,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 98,
+      "entityType": 0,
+      "entityId": 48,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 99,
+      "entityType": 0,
+      "entityId": 48,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 100,
+      "entityType": 0,
+      "entityId": 48,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 101,
+      "entityType": 0,
+      "entityId": 48,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 102,
+      "entityType": 0,
+      "entityId": 48,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 103,
+      "entityType": 0,
+      "entityId": 49,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 104,
+      "entityType": 0,
+      "entityId": 49,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 105,
+      "entityType": 0,
+      "entityId": 50,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 106,
+      "entityType": 0,
+      "entityId": 50,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 107,
+      "entityType": 0,
+      "entityId": 51,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 108,
+      "entityType": 0,
+      "entityId": 34,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 109,
+      "entityType": 0,
+      "entityId": 28,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 110,
+      "entityType": 0,
+      "entityId": 52,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 111,
+      "entityType": 0,
+      "entityId": 52,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 112,
+      "entityType": 0,
+      "entityId": 53,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 113,
+      "entityType": 0,
+      "entityId": 53,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 114,
+      "entityType": 0,
+      "entityId": 54,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 115,
+      "entityType": 0,
+      "entityId": 54,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 116,
+      "entityType": 0,
+      "entityId": 55,
+      "dayOfWeek": 5,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 117,
+      "entityType": 0,
+      "entityId": 55,
+      "dayOfWeek": 5,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 118,
+      "entityType": 0,
+      "entityId": 56,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 119,
+      "entityType": 0,
+      "entityId": 57,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 120,
+      "entityType": 0,
+      "entityId": 57,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 121,
+      "entityType": 0,
+      "entityId": 57,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 122,
+      "entityType": 0,
+      "entityId": 58,
+      "dayOfWeek": 5,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 123,
+      "entityType": 0,
+      "entityId": 58,
+      "dayOfWeek": 5,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 124,
+      "entityType": 0,
+      "entityId": 59,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 125,
+      "entityType": 0,
+      "entityId": 56,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 126,
+      "entityType": 0,
+      "entityId": 60,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 127,
+      "entityType": 0,
+      "entityId": 61,
+      "dayOfWeek": 5,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 128,
+      "entityType": 0,
+      "entityId": 62,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 129,
+      "entityType": 0,
+      "entityId": 63,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 130,
+      "entityType": 0,
+      "entityId": 64,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 131,
+      "entityType": 0,
+      "entityId": 65,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 132,
+      "entityType": 0,
+      "entityId": 62,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 133,
+      "entityType": 0,
+      "entityId": 26,
+      "dayOfWeek": 2,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 134,
+      "entityType": 0,
+      "entityId": 66,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 135,
+      "entityType": 0,
+      "entityId": 67,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 136,
+      "entityType": 0,
+      "entityId": 68,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 137,
+      "entityType": 0,
+      "entityId": 68,
+      "dayOfWeek": 4,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 138,
+      "entityType": 0,
+      "entityId": 69,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "15:40:00",
+      "isLocked": true
+    },
+    {
+      "id": 139,
+      "entityType": 0,
+      "entityId": 69,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "15:40:00",
+      "isLocked": true
+    },
+    {
+      "id": 140,
+      "entityType": 0,
+      "entityId": 69,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "15:40:00",
+      "isLocked": true
+    },
+    {
+      "id": 141,
+      "entityType": 0,
+      "entityId": 3,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "12:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 142,
+      "entityType": 0,
+      "entityId": 12,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 143,
+      "entityType": 0,
+      "entityId": 40,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 144,
+      "entityType": 0,
+      "entityId": 56,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 145,
+      "entityType": 0,
+      "entityId": 56,
+      "dayOfWeek": 3,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 146,
+      "entityType": 0,
+      "entityId": 70,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    },
+    {
+      "id": 147,
+      "entityType": 0,
+      "entityId": 71,
+      "dayOfWeek": 1,
+      "startTime": "07:00:00",
+      "endTime": "18:30:00",
+      "isLocked": true
+    }
+  ]
+}

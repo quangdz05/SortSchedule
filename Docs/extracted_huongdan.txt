@@ -1,0 +1,487 @@
+TRƯỜNG ĐẠI HỌC VIỆT NHẬT
+
+HƯỚNG DẪN THỰC HIỆN ĐỒ ÁN CHUYÊN NGÀNH
+
+
+Hình thức: Đồ án nhóm + Sản phẩm + Báo cáo + Vấn đáp
+
+
+Học kỳ: …… Năm học: …………… Giảng viên hướng dẫn: TS. Phạm Đức Thọ
+
+MỤC LỤC
+MỤC LỤC2
+THÔNG TIN CHUNG3
+Mục tiêu và yêu cầu cốt lõi3
+Chuẩn đầu ra (CĐR)3
+Hình thức và sản phẩm nộp3
+YÊU CẦU CHUNG3
+ĐỀ TÀI & DANH SÁCH CÁC NHÓM3
+TIÊU CHÍ CHẤM ĐIỂM4
+Cấu trúc điểm & quy đổi điểm cá nhân5
+HƯỚNG DẪN THỰC HIỆN & ĐÁNH GIÁ6
+Quy trình gợi ý6
+Đánh giá đồng đẳng có trọng số (Weighted Scoring Model)6
+Tự đánh giá cá nhân (Self-evaluation)7
+Vấn đáp / Phỏng vấn trực tiếp (trọng số 10%)7
+PHỤ LỤC 1 – MẪU BÁO CÁO ĐỒ ÁN NHÓM8
+Mở đầu8
+Khảo sát & phân tích yêu cầu8
+Thiết kế giải pháp8
+Hiện thực hóa sản phẩm8
+Kiểm thử & đánh giá sản phẩm8
+Kết luận & hướng phát triển8
+Tài liệu tham khảo8
+Phụ lục: Phân công công việc & minh chứng8
+PHỤ LỤC 2 – MẪU BÁO CÁO CÁ NHÂN9
+Đánh giá nhóm (Evaluation of team)9
+Tự đánh giá (Self-evaluation)9
+Phụ lục minh chứng9
+
+
+THÔNG TIN CHUNG
+Mục tiêu và yêu cầu cốt lõi
+Đồ án chuyên ngành yêu cầu sinh viên làm việc theo nhóm để TỰ TÌM một vấn đề thực tế và XÂY DỰNG một sản phẩm giải quyết vấn đề đó. Sản phẩm là tùy chọn về hình thức (ứng dụng web, ứng dụng AI, hệ thống VR, công cụ thị giác máy tính, sản phẩm truyền thông số…) nhưng phải chạy được và chứng minh được giá trị thực tiễn.
+Chuẩn đầu ra (CĐR)
+CĐR1: Phát hiện, phân tích và phát biểu được một vấn đề thực tế có ý nghĩa.
+CĐR2: Phân tích yêu cầu, thiết kế và hiện thực hóa giải pháp thành sản phẩm hoàn chỉnh.
+CĐR3: Vận dụng công nghệ/kỹ thuật chuyên ngành phù hợp; demo và kiểm thử sản phẩm.
+CĐR4: Làm việc nhóm hiệu quả, liêm chính học thuật, tự đánh giá và phản tỉnh.
+Hình thức và sản phẩm nộp
+Đồ án được chấm vào cuối kỳ. Mỗi nhóm nộp trọn gói gồm:
+Sản phẩm hoàn chỉnh (mã nguồn + bản chạy được/triển khai) và buổi demo trực tiếp.
+Báo cáo đồ án nhóm (theo mẫu Phụ lục 1).
+Báo cáo cá nhân của từng thành viên (tự đánh giá + đánh giá đồng đẳng — Phụ lục 2).
+Tham gia vấn đáp cá nhân với giảng viên.
+
+YÊU CẦU CHUNG
+Sản phẩm: phải chạy được, có hướng dẫn cài đặt/sử dụng; mã nguồn quản lý trên Git (GitHub/GitLab); ghi rõ nguồn các thư viện/đoạn mã bên thứ ba.
+Báo cáo: khổ A4, Times New Roman 13, giãn dòng 1.5, lề trái 3 cm, các lề còn lại 2 cm; độ dài 15 – 30 trang (không kể phụ lục).
+Trang bìa: tên đề tài, nhóm, danh sách thành viên & vai trò, giảng viên hướng dẫn, thời gian.
+Trích dẫn theo chuẩn nhất quán (IEEE/APA); kèm liên kết repository và video demo (nếu có).
+Tỷ lệ đạo văn < 20%. Nếu vượt 20%, bài nhận 0 điểm theo Quy định chống đạo văn của Trường ĐH Việt Nhật.
+ĐỀ TÀI & DANH SÁCH CÁC NHÓM
+
+Mỗi nhóm thực hiện đề tài đã đăng ký:
+
+Nhóm
+Đề tài
+Thành viên (MSSV – Họ tên)
+
+
+1
+
+
+Ứng dụng AI trong việc trích chọn đặc trưng khuôn mặt và biểu cảm người học
+23110221 – Phạm Quốc Thắng (Nhóm trưởng) 23110185 – Nguyễn Lê Giang Lam
+23110203 – Hoàng Ngân 23110225 – Quản Minh Tiến 23110232 – Bùi Xuân Vinh 23110309 – Lại Thị Thanh Xuân
+
+
+2
+
+
+Xây dựng Hệ thống Web Đặt lịch và Quản lý sử dụng thiết bị phòng Lab
+23110170 – Đặng Huy Hoàng (Nhóm trưởng) 23110339 – Nguyễn Hữu Huy Hoàng 23110331 – Phùng Minh Hưng
+23110184 – Vũ Dương Kiệt 23110196 – Lê Văn Minh 23110197 – Lương Hải Minh
+
+3
+Nghiên cứu hệ thống phản hồi thích nghi (Adaptive Feedback) dựa trên chất lượng thuyết trình
+23110234 – Phạm Thành Vinh (Nhóm trưởng) 23110164 – Đào Ngọc Hải
+
+4
+
+Ứng dụng AI trong sản xuất PR video
+23110213 – Tạ Hồng Quân (Nhóm trưởng) 23110206 – Nguyễn Như Nguyên 23110216 – Lâm Hải Sơn
+23110218 – Trịnh Đình Thạch
+
+5
+
+Thiết kế môi trường VR hỗ trợ Hình học không gian với tương tác cử chỉ tay
+23110208 – Nguyễn Phương Nhung (Nhóm trưởng) 23110187 – Đỗ Thị Kiều Linh
+23110205 – Trần Hồng Ngọc 22110117 – Nguyễn Minh Đức
+
+6
+
+Ứng dụng lập lịch
+23110313 – Mai Thế Toàn (Nhóm trưởng) 23110328 – Dương Văn Quang
+23110316 – Nguyễn Thế Quang 23110314 – Bùi Quang Vinh
+7
+Tối ưu nhận dạng phiếu chấm thi trắc nghiệm sử dụng Computer Vision
+23110177 – Đỗ Thị Huyền (Nhóm trưởng)
+
+
+TIÊU CHÍ CHẤM ĐIỂM
+Đồ án được chấm theo 7 tiêu chí dưới đây (thang điểm 10). Sản phẩm & Demo có trọng số cao nhất (40%):
+
+Tiêu chí
+TL
+Xuất sắc (9-10)
+Tốt (7-8)
+Trung bình (5-6)
+Không đạt (0-4)
+
+1. Xác định vấn đề & tính mới / khả thi
+
+
+10%
+Vấn đề thực tế rõ ràng, có ý nghĩa; giải pháp có tính mới hoặc giá trị thực tiễn cao; phạm vi khả thi
+
+Vấn đề rõ ràng, có ý nghĩa; giải pháp hợp lý; phạm vi khả thi
+
+Vấn đề chưa thật rõ hoặc tính ứng dụng còn mờ nhạt
+
+Không xác định được vấn đề hoặc vấn đề không phù hợp
+2. Phân tích yêu cầu & thiết kế giải pháp
+
+15%
+Phân tích yêu cầu đầy đủ; kiến trúc/thiết kế rõ
+Phân tích yêu cầu khá đầy đủ; thiết
+Phân tích sơ sài; thiết kế chưa rõ
+Thiếu phân tích/thiết kế hoặc không phù hợp
+
+Tiêu chí
+TL
+Xuất sắc (9-10)
+Tốt (7-8)
+Trung bình (5-6)
+Không đạt (0-4)
+
+
+ràng, hợp lý, có sơ đồ minh họa; lựa chọn công nghệ được lý giải tốt
+kế hợp lý; có lý giải công nghệ
+ràng hoặc thiếu sơ đồ
+
+
+
+3. Sản phẩm & Demo
+
+
+
+40%
+Sản phẩm hoàn thiện, chạy ổn định, đáp ứng đầy đủ yêu cầu đề ra; demo thuyết phục; có kiểm thử; trải nghiệm tốt
+
+Sản phẩm chạy được, đáp ứng phần lớn yêu cầu; demo rõ ràng; có kiểm thử cơ bản
+
+Sản phẩm chạy được một phần; còn lỗi; đáp ứng một số yêu cầu
+
+
+Sản phẩm không chạy được hoặc không hoàn thành
+
+
+4. Báo cáo đồ án
+
+
+15%
+Báo cáo đầy đủ, mạch lạc, đúng cấu trúc; trình bày chuyên nghiệp; trích dẫn đầy đủ
+Báo cáo đủ phần chính, rõ ràng; có một vài lỗi định dạng/trích dẫn
+
+Báo cáo thiếu phần hoặc bố cục chưa rõ; nhiều lỗi
+
+Báo cáo sơ sài, thiếu nhiều phần
+
+
+5. Đánh giá cá nhân & đồng đẳng
+
+
+5%
+Tự đánh giá sâu sắc; mô hình đánh giá đồng đẳng công bằng, có căn cứ; phản tỉnh và bài học rõ ràng
+
+Có tự đánh giá và đánh giá đồng đẳng hợp lý; phản tỉnh khá
+
+
+Tự đánh giá sơ sài, ít căn cứ
+
+
+Không có hoặc không liên quan
+
+6. Đạo văn / Liêm chính học thuật
+
+5%
+Tỷ lệ đạo văn < 5%; ghi nhận rõ nguồn mã/thư viện bên thứ ba
+
+Tỷ lệ đạo văn: 5%
+- 10%
+
+Tỷ lệ đạo văn: 10% - 15%
+
+Tỷ lệ đạo văn: 15% - 20%
+
+7. Vấn đáp / Phỏng vấn trực tiếp
+
+
+10%
+Trả lời trôi chảy, chính xác; hiểu sâu sản phẩm và thiết kế; chứng tỏ rõ đóng góp cá nhân
+
+Trả lời đúng phần lớn câu hỏi; hiểu bài tốt
+
+Trả lời câu hỏi cơ bản nhưng lúng túng với câu hỏi sâu
+
+Không trả lời được hoặc không chứng tỏ được đóng góp
+
+Lưu ý: Nếu tỷ lệ đạo văn lớn hơn 20%, đồ án nhận 0 điểm theo Quy định chống đạo văn của Trường ĐH Việt Nhật.
+Cấu trúc điểm & quy đổi điểm cá nhân
+
+TT
+Tiêu chí
+CĐR
+Thang điểm
+Ghi chú
+1
+1
+CĐR1
+1.0
+Xác định vấn đề & tính mới/khả thi
+2
+2
+CĐR1, CĐR2
+1.5
+Phân tích yêu cầu & thiết kế giải pháp
+3
+3
+CĐR2, CĐR3
+4.0
+Sản phẩm & Demo (trọng số cao nhất)
+4
+4
+CĐR2
+1.5
+Báo cáo đồ án
+5
+5
+CĐR4
+0.5
+Đánh giá cá nhân & đồng đẳng
+
+TT
+Tiêu chí
+CĐR
+Thang điểm
+Ghi chú
+6
+6
+CĐR4
+0.5
+Đạo văn / liêm chính học thuật
+7
+7
+CĐR1, CĐR3
+1.0
+Vấn đáp / phỏng vấn (chấm cá nhân)
+Tổng
+7 tiêu chí
+4 CĐR
+10 điểm
+
+Quy đổi điểm cá nhân: Tiêu chí 1–6 chấm trên sản phẩm và báo cáo nhóm (điểm nhóm); tiêu chí 7 (Vấn đáp) chấm riêng từng cá nhân. Điểm cá nhân = (điểm nhóm tiêu chí 1–6) × hệ số đóng góp + điểm vấn đáp cá nhân. Hệ số đóng góp lấy từ Mô hình đánh giá đồng đẳng (mục E.2) kết hợp đánh giá của giảng viên; thành viên đóng góp trung bình nhận hệ số 1.0.
+HƯỚNG DẪN THỰC HIỆN & ĐÁNH GIÁ
+Quy trình gợi ý
+Khảo sát, tìm và phát biểu vấn đề thực tế; xác định người dùng mục tiêu và giá trị mang lại.
+Phân tích yêu cầu (chức năng/phi chức năng); nghiên cứu giải pháp & công nghệ liên quan.
+Thiết kế hệ thống (kiến trúc, CSDL, giao diện, mô hình) và lập kế hoạch phân công.
+Hiện thực hóa sản phẩm theo các vòng lặp; kiểm thử và hoàn thiện.
+Viết báo cáo nhóm; mỗi thành viên hoàn thành báo cáo cá nhân.
+Chuẩn bị demo + slide; nộp trọn gói và tham gia vấn đáp cuối kỳ.
+Đánh giá đồng đẳng có trọng số (Weighted Scoring Model)
+Mỗi sinh viên xây dựng mô hình chấm điểm có trọng số cho toàn bộ thành viên (kể cả bản thân). Tự chọn tiêu chí và trọng số, chấm mỗi thành viên thang 1 – 10. Điểm tổng = Σ(trọng số × điểm)
+÷ Σ(trọng số). Mô hình phải tạo dải điểm phân biệt mức đóng góp, kèm nhận xét 150 – 200 từ/người, có căn cứ (Git history, biên bản họp, bảng công việc).
+
+Tiêu chí (Factor)
+Trọng số
+TV A
+TV B
+TV C
+TV D
+TV E
+TV F
+Đóng góp chuyên môn / kỹ thuật
+
+
+
+
+
+
+
+Lập trình & xây dựng sản phẩm
+
+
+
+
+
+
+
+Thiết kế & tài liệu
+
+
+
+
+
+
+
+Tham gia họp & đúng hạn
+
+
+
+
+
+
+
+Trình bày / demo
+
+
+
+
+
+
+
+Tinh thần hợp tác
+
+
+
+
+
+
+
+ĐIỂM TỔNG (có trọng số)
+
+
+
+
+
+
+
+Bảng – Mô hình đánh giá thành viên theo trọng số (điền khi làm)
+
+Tự đánh giá cá nhân (Self-evaluation)
+Mỗi sinh viên viết ba mục trong báo cáo cá nhân:
+Đóng góp của bản thân vào sản phẩm (200 – 300 từ): mô-đun/tính năng đã làm, kèm minh chứng.
+Phản tỉnh về quá trình (200 – 300 từ): khó khăn kỹ thuật, cách giải quyết, điểm mạnh/yếu.
+Bài học học hỏi được (200 – 300 từ): kỹ năng/công nghệ mới, kế hoạch cải thiện; liên hệ CĐR.
+Vấn đáp / Phỏng vấn trực tiếp (trọng số 10%)
+Sau demo, mỗi sinh viên tham gia vấn đáp (5 – 10 phút/SV), chấm theo cá nhân. Câu hỏi mẫu:
+Vấn đề nhóm giải quyết là gì? Vì sao nó quan trọng và giải pháp khác biệt ở đâu?
+Kiến trúc/thiết kế tổng thể của sản phẩm? Vì sao chọn công nghệ này?
+Phần nào của sản phẩm do chính em xây dựng? Hãy demo/giải thích đoạn mã đó.
+Sản phẩm đã được kiểm thử thế nào? Còn hạn chế gì và hướng phát triển ra sao?
+Nếu quy mô người dùng/dữ liệu tăng mạnh, sản phẩm xử lý thế nào?
+Lưu ý: Điểm vấn đáp chấm riêng từng cá nhân; thành viên cùng nhóm có thể nhận điểm khác nhau.
+
+PHỤ LỤC 1 – MẪU BÁO CÁO ĐỒ ÁN NHÓM
+(Sao chép phần này thành tệp riêng. Đoạn in nghiêng xám là chỉ dẫn — thay bằng nội dung của nhóm.)
+
+Tên đề tài
+……………………………………………
+Nhóm / Lớp
+……………………………………………
+Thành viên & vai trò
+……………………………………………
+Giảng viên hướng dẫn
+TS. Phạm Đức Thọ
+Liên kết repository / demo
+……………………………………………
+
+
+Mở đầu
+[1.1. Bối cảnh và vấn đề thực tế. 1.2. Mục tiêu và phạm vi. 1.3. Đối tượng người dùng & giá trị mang lại.]
+Khảo sát & phân tích yêu cầu
+[Khảo sát giải pháp hiện có; yêu cầu chức năng và phi chức năng; use case chính.]
+Thiết kế giải pháp
+[Kiến trúc hệ thống, thiết kế CSDL, thiết kế giao diện/mô hình; lý giải lựa chọn công nghệ — kèm sơ đồ.]
+Hiện thực hóa sản phẩm
+[Các mô-đun/tính năng chính; công nghệ sử dụng; ảnh chụp màn hình; điểm kỹ thuật nổi bật.]
+Kiểm thử & đánh giá sản phẩm
+[Phương pháp kiểm thử, kết quả; đánh giá mức đáp ứng yêu cầu; hạn chế.]
+Kết luận & hướng phát triển
+[Tóm tắt kết quả đạt được; hạn chế; hướng mở rộng.]
+Tài liệu tham khảo
+[Chuẩn IEEE/APA. Mọi nguồn trích dẫn trong bài đều phải xuất hiện ở đây.]
+Phụ lục: Phân công công việc & minh chứng
+[Bảng phân công từng thành viên, mốc thời gian, minh chứng (Git history, biên bản họp, bảng Trello/Jira).]
+
+PHỤ LỤC 2 – MẪU BÁO CÁO CÁ NHÂN
+(Mỗi sinh viên nộp một bản. Sao chép phần này thành tệp riêng.)
+
+Họ và tên
+……………………………………………
+Mã sinh viên
+……………………………………………
+Nhóm / Lớp
+……………………………………………
+Tên đề tài nhóm
+……………………………………………
+Vai trò trong nhóm
+……………………………………………
+
+
+Đánh giá nhóm (Evaluation of team)
+Điền mô hình đánh giá có trọng số cho toàn bộ thành viên (xem hướng dẫn mục E.2):
+
+Tiêu chí (Factor)
+Trọng số
+TV A
+TV B
+TV C
+TV D
+TV E
+TV F
+Đóng góp chuyên môn / kỹ thuật
+
+
+
+
+
+
+
+Lập trình & xây dựng sản phẩm
+
+
+
+
+
+
+
+Thiết kế & tài liệu
+
+
+
+
+
+
+
+Tham gia họp & đúng hạn
+
+
+
+
+
+
+
+Trình bày / demo
+
+
+
+
+
+
+
+Tinh thần hợp tác
+
+
+
+
+
+
+
+ĐIỂM TỔNG (có trọng số)
+
+
+
+
+
+
+
+
+[Nhận xét cho từng thành viên: mỗi người 150 – 200 từ, nêu rõ căn cứ.]
+Tự đánh giá (Self-evaluation)
+[2.1. Đóng góp của bản thân vào sản phẩm (200 – 300 từ).] [2.2. Phản tỉnh về quá trình thực hiện (200 – 300 từ).]
+[2.3. Bài học học hỏi được (200 – 300 từ).]
+Phụ lục minh chứng
+[Lịch sử commit, ảnh bảng công việc, biên bản họp, các mô-đun/tính năng cá nhân đã làm…]

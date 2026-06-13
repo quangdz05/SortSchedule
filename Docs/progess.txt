@@ -1,0 +1,238 @@
+	
+SortSchedule
+Tài liệu Kỹ thuật — Module Xếp Lịch Học
+Phiên bản 2.0 · Toàn bộ luồng xử lý từ Input đến Lịch hoàn chỉnh
+
+
+Thuật toán
+Graph Coloring (DSatur)
+Tabu Search 2000 iter	Stack
+.NET 10 · C# 13
+EF Core · Redis · xUnit	Phạm vi
+5 ngành · 3 năm học
+GV thường trú + mời
+ 
+1. Tổng quan Module Xếp Lịch
+Module xếp lịch là lõi của SortSchedule, chịu trách nhiệm tự động phân bổ Lesson (buổi học) vào bộ ba (Teacher, Room, TimeSlot) thoả mãn toàn bộ hard constraints và tối ưu soft constraints.
+
+1.1 Ba câu hỏi cốt lõi
+Câu hỏi	Trả lời bởi	Output
+Ai dạy?	GraphColoringSolver (pha 1) Constraint: AvailableWindow, MaxSlots	AssignedTeacherId trên Lesson
+Ở đâu?	GraphColoringSolver (pha 1) Constraint: RoomType, Capacity	AssignedRoomId (null nếu Online)
+Khi nào?	TabuSearchSolver (pha 2) Constraint: Spread, Gap, Preference	AssignedTimeSlotId trên Lesson
+
+1.2 Kiến trúc Pipeline — 4 bước
+Bước	Tên	Đầu vào	Đầu ra
+①	Input Validation	ScheduleScenario (sections, teachers, rooms)	Validated scenario hoặc ValidationError
+②	Graph Coloring — DSatur	Validated scenario + AvailableWindow	Seed schedule — hard constraints clean
+③	Tabu Search Optimizer	Seed schedule + LecturerConstraints	Optimized schedule với HardSoftScore
+④	Conflict Reporter	Optimized schedule	List<ScheduleConflict> cho Admin
+
+2. Bước ① — Input Validation
+Trước khi chạy solver, hệ thống kiểm tra tính đầy đủ và nhất quán của dữ liệu đầu vào. Lỗi ở bước này trả về ngay — không chạy solver với data thiếu.
+
+2.1 Các kiểm tra bắt buộc
+Kiểm tra	Điều kiện lỗi	Hành động
+Section không có GV	Teachers.Count == 0	Throw ValidationException
+GV mời chưa có AvailableWindow	Type==Guest && Windows.Empty	Throw — Admin phải lock window trước
+Session không có StudentGroup	StudentGroupIds.Empty	Throw ValidationException
+Phòng không đủ sức chứa cho bất kỳ section nào	Tất cả Room.Capacity < tổng SV	Warning — không Throw, báo Admin
+Số TimeSlot < số Lesson cần xếp	AvailableSlots < TotalLessons	Throw — không thể xếp đủ
+
+2.2 Thứ tự ưu tiên Lesson — Đầu vào cho DSatur
+Sau khi validate, solver sắp xếp lại các Lesson theo độ khó giảm dần trước khi tô màu đồ thị:
+
+Độ ưu	Tiêu chí	Lý do	Ví dụ
+1	GV mời (Guest) + AvailableWindow hẹp	Ít slot nhất — phải xếp trước khi hết chỗ	GS. Koichi Nomura: chỉ T2+T4 sáng
+2	Môn Required + SessionsPerWeek > 1	Vừa bắt buộc vừa cần nhiều slot	Kỹ thuật NN: Required, 2 buổi/tuần
+3	Cross-department section (shared)	Nhiều StudentGroup → conflict phức tạp	An ninh PTBV: BCSE+MJM+EFTH
+4	GV Resident + môn Required	Linh hoạt hơn về slot	TS. Tạ Quang Ngọc: MySQL
+5	Môn Elective (tự chọn)	Linh hoạt nhất — xếp sau cùng	Học máy cơ bản, An ninh mạng
+
+3. Bước ② — Graph Coloring (DSatur Solver)
+DSatur (Degree of Saturation) là thuật toán tô màu đồ thị heuristic. Mỗi Lesson là một node, hai Lesson có edge nối nhau nếu không thể cùng TimeSlot. DSatur luôn tô node có saturation cao nhất trước.
+
+3.1 Xây dựng Conflict Graph
+Conflict graph là nền tảng của toàn bộ pha này. Hai Lesson có edge khi chúng share ít nhất một tài nguyên:
+
+Điều kiện tạo edge	Giải thích	Ví dụ thực tế
+Cùng Teacher	GV không thể ở 2 nơi cùng lúc	TS. Tạ Quang Ngọc dạy MySQL HP1 và HP2 → edge
+Cùng Room	Phòng không thể có 2 lớp cùng lúc	MĐ-509 vừa có An ninh PTBV vừa có EFTH → edge
+Cùng StudentGroup	Nhóm SV không thể học 2 môn cùng lúc	BCSE-2024 có Thuật toán và MySQL cùng giờ → edge
+Multi-session: cùng ngày	Buổi 1 và buổi 2 cùng môn không được cùng ngày	Kỹ thuật NN buổi 1 và buổi 2 → edge nếu cùng ngày
+Elective: cùng ngành+năm	2 môn tự chọn cùng Faculty+Major+Year	An ninh mạng và Học máy cùng BCSE-2024 → edge
+
+3.2 Thuật toán DSatur — Pseudocode
+FUNCTION DSaturSolve(lessons, scenario):   graph = BuildConflictGraph(lessons)   uncolored = lessons.OrderBy(priority)  // ưu tiên Guest, Required, Multi-session      WHILE uncolored.Any():     // Chọn node có saturation cao nhất (nhiều màu hàng xóm nhất)     node = uncolored.MaxBy(n => n.NeighborColors.Count * 1000 + n.Degree)          // Lấy tập slot hợp lệ     validSlots = GetValidSlots(node, scenario)          IF validSlots.Empty:       conflicts.Add(new UnresolvedConflict(node))       CONTINUE  // báo lỗi, tiếp tục xếp lesson khác          // Chọn slot tốt nhất     bestSlot = validSlots.MinBy(s => ScoreSlot(s, node, scenario))     Assign(node, bestSlot)     UpdateSaturation(graph, node)  // cập nhật saturation hàng xóm      RETURN (seedSchedule, conflicts)
+
+3.3 GetValidSlots — Whitelist vs Blacklist
+Logic lấy slot hợp lệ khác nhau hoàn toàn giữa GV mời và GV thường trú:
+
+	GV mời giảng (Guest)	GV thường trú (Resident)
+Logic	WHITELIST
+Slot PHẢI nằm trong AvailableWindow	BLACKLIST
+Slot KHÔNG được là slot bận đã khai báo
+Timezone	GV Nhật (UTC+9): slot Vietnam → convert sang JST, kiểm tra giờ hợp lý (8h-18h JST)	Không áp dụng
+Online	DeliveryMode=Online → skip Room check, vẫn check TimeSlot	Offline → phải có Room phù hợp
+Multi-session	Buổi 2 phải cách buổi 1 ≥ 1 ngày	Buổi 2 phải cách buổi 1 ≥ 1 ngày
+
+3.4 ScoreSlot — Chọn slot tốt nhất trong validSlots
+Trong tập slot hợp lệ, DSatur chọn slot có điểm thấp nhất (penalty thấp = slot tốt hơn):
+
+Tiêu chí	Penalty	Ghi chú
+Ngày đã có nhiều lesson của nhóm SV này	+30/lesson	Giảm dồn lịch cho SV
+Slot cuối ngày (tiết 10-11)	+20	Ưu tiên slot đầu ngày cho môn nặng
+GV mời: ngày khác với các lesson đã xếp	+50	Gom ngày cho GV mời — giảm di chuyển
+Multi-session: buổi 2 cách buổi 1 < 2 ngày	+50	Ưu tiên cách nhau ≥ 2 ngày
+GV Resident: slot không phải preference	+10-20	Từ LecturerConstraint.Weight
+
+4. Bước ③ — Tabu Search Optimizer
+Tabu Search nhận seed từ DSatur và tối ưu HardSoftScore. Với seed đã sạch hard constraints, Tabu chỉ tập trung vào soft constraints — hội tụ nhanh hơn nhiều so với seed random.
+
+4.1 Tham số điều chỉnh
+Tham số	Giá trị cũ	Giá trị mới	Lý do thay đổi
+MaxIterations	5000	2000	Seed tốt hơn → ít iter đủ
+NeighborsPerIteration	300	200	Search space nhỏ hơn
+Tỷ lệ Change:Swap	70:30	60:40	Swap hiệu quả hơn với seed tốt
+Tabu tenure	20	15	Agility cao hơn
+Adaptive stopping (MỚI)	Không có	500 iter no-improve	Tránh lãng phí thời gian
+
+4.2 Cơ chế sinh Neighbor
+Move 1 — Change (60%): Đổi TimeSlot của một Lesson
+Chọn ngẫu nhiên một Lesson, thử gán TimeSlot mới. Chỉ accept nếu không tạo Hard violation mới.
+
+FUNCTION GenerateChangeMove(lesson, schedule, scenario):   candidateSlots = GetValidSlots(lesson, scenario)  // tập slot hợp lệ   candidateSlots.Remove(lesson.AssignedTimeSlot)    // trừ slot hiện tại   IF candidateSlots.Empty: RETURN null   newSlot = candidateSlots.RandomSample()   RETURN new ChangeMove(lesson.Id, newSlot)
+
+Move 2 — Swap (40%): Hoán đổi TimeSlot giữa 2 Lesson
+Chọn 2 Lesson, hoán đổi TimeSlot. Hiệu quả hơn Change khi cần giải quyết deadlock — một lesson không có slot trống nhưng có thể swap với lesson khác.
+
+FUNCTION GenerateSwapMove(lesson1, lesson2, schedule):   // Kiểm tra hoán đổi có tạo hard violation không   temp1 = lesson1 WITH slot = lesson2.AssignedTimeSlot   temp2 = lesson2 WITH slot = lesson1.AssignedTimeSlot   IF IsHardViolation(temp1) OR IsHardViolation(temp2): RETURN null   RETURN new SwapMove(lesson1.Id, lesson2.Id)
+
+4.3 HardSoftScore — Hàm chấm điểm
+Score quyết định neighbor nào được chọn. Hard violations luôn ưu tiên hơn Soft — solver không bao giờ accept move tăng Hard dù giảm Soft nhiều.
+
+Constraint	Score	Ghi chú
+HARD VIOLATIONS		
+GV/Room/StudentGroup conflict	-10000	Mỗi vi phạm
+GV mời ngoài AvailableWindow	-10000	Near-hard, solver tránh tuyệt đối
+Phòng không đủ sức chứa	-5000	Mỗi section bị vi phạm
+Multi-session: 2 buổi cùng ngày	-8000	Bắt buộc cách nhau ≥ 1 ngày
+Elective conflict cùng ngành+năm	-5000	SV không thể chọn cả 2
+SOFT PENALTIES		
+SV dồn quá nhiều môn 1 ngày (>4 lesson)	-40	Mỗi lesson vượt ngưỡng
+SV không dàn trải đều (Gini coefficient)	-30	Tính theo phân phối lesson/ngày
+GV mời: lesson rải nhiều ngày	-50	Mỗi ngày thêm ngoài ngày đầu tiên
+GV thường trú: slot không phải preference	-weight	Từ LecturerConstraint.Weight (10-50)
+Multi-session: buổi 2 cách buổi 1 < 2 ngày	-50	Soft — prefer ≥ 2 ngày
+GV Online Nhật: slot tối VN (=đêm JST)	-30	Timezone constraint — mới
+
+4.4 Aspiration Criterion
+Nếu một move nằm trong Tabu list nhưng tạo ra score tốt hơn best-ever score, move đó vẫn được chấp nhận (override tabu). Điều này tránh bỏ lỡ nghiệm tốt.
+
+IF move IN tabuList:     IF newScore > bestScore:  // aspiration criterion         ACCEPT move          // override tabu — không bỏ lỡ nghiệm tốt     ELSE:         SKIP move            // vẫn tabu
+
+4.5 Adaptive Stopping
+Thay vì chạy đúng 2000 iteration, solver dừng sớm nếu không cải thiện được score sau 500 vòng liên tiếp:
+
+stagnationCount = 0 FOR iter IN 1..MaxIterations:     neighbors = GenerateNeighbors(200)     bestNeighbor = SelectBest(neighbors)     IF bestNeighbor.Score > currentBestScore:         currentBestScore = bestNeighbor.Score         stagnationCount = 0  // reset     ELSE:         stagnationCount++         IF stagnationCount >= 500:             BREAK  // dừng sớm — không còn cải thiện
+
+5. Bước ④ — Conflict Reporter
+Sau khi solver hoàn tất, ConflictReporter phân tích kết quả và tạo báo cáo chi tiết cho Admin. Đây là điểm khác biệt quan trọng so với hệ thống hiện tại — không được âm thầm bỏ qua lỗi.
+
+5.1 Phân loại Conflict
+Loại	Level	Ví dụ	Hành động Admin
+GuestNoSlot	Hard	Koichi Nomura: buổi 2 không có slot	Đàm phán lại window với GV hoặc tìm GV thay thế
+RequiredNotPlaced	Hard	Môn bắt buộc thiếu 1 buổi/tuần	Tăng số phòng hoặc điều chỉnh GV
+ElectiveConflict	Soft	2 môn tự chọn ESAS cùng T5 tiết 5	Dời 1 môn sang slot khác thủ công nếu cần
+StudentGroupOverload	Soft	BCSE-2024 có 5 lesson vào T2	Xem xét dời 1-2 lesson sang ngày khác
+TimezoneViolation	Soft	Tamai: lesson lúc 17:00 VN = 19:00 JST	Dời sang slot sáng/trưa
+
+5.2 Output API Response
+public class ScheduleResult {     public Guid ScheduleId { get; init; }     public HardSoftScore Score { get; init; }    // (-0, -142) = 0 hard, 142 soft penalty     public Schedule Schedule { get; init; }      // Lessons đã được assign     public List<ScheduleConflict> Conflicts { get; init; }     public SolverStats Stats { get; init; }      // thời gian, số iter, phase }  public class ScheduleConflict {     public ConflictType Type { get; init; }     public ConflictLevel Level { get; init; }    // Hard | Soft     public List<Guid> AffectedEntityIds { get; init; }     public string Message { get; init; }     // "GS. Koichi Nomura không có slot nào cho Kỹ thuật NN buổi 2" }
+
+6. Bảng Constraints Đầy đủ
+6.1 Hard Constraints — vi phạm = lịch không hợp lệ
+Constraint	Điều kiện	Áp dụng cho
+No-split GV	∀ slot: count(lessons với same teacher) ≤ 1	Mọi teacher
+No-split Room	∀ slot: count(lessons với same room) ≤ 1	Trừ DeliveryMode=Online
+No-split StudentGroup	∀ slot: count(lessons có same group) ≤ 1	Check qua Section.StudentGroupIds
+AvailableWindow	slot ∈ windows của GV mời (whitelist)	TeacherType=Guest
+Timezone	slot.VNTime → convert JST ∈ [8h-18h]	Online GV Nhật Bản
+Sức chứa	room.Capacity ≥ sum(group.Size in section)	Mọi lesson Offline
+RoomType	room.RoomType = course.RequiredRoomType	Lab, phòng thực hành
+Multi-session no-same-day	lessons[i].day ≠ lessons[j].day ∀ i≠j	SessionsPerWeek > 1
+Elective no-conflict	∀ 2 elective sections cùng Major+Year: slot khác nhau	CourseType=Elective
+Required fully placed	count(placed lessons) = section.SessionsPerWeek	CourseType=Required
+MaxSlotsPerWeek GV	sum(lessons của teacher) ≤ teacher.MaxSlotsPerWeek	Theo hợp đồng
+
+6.2 Soft Constraints — vi phạm = trừ điểm
+Constraint	Weight	Đối tượng	Công thức penalty
+Dàn trải đều SV	-30	StudentGroup	Gini(lessons/ngày) × 100
+Max lesson/ngày SV	-40	StudentGroup	max(0, count - 4) × 40 mỗi ngày
+Gom ngày GV mời	-50	Guest Teacher	(distinctDays - 1) × 50
+Slot ưa thích GV	-weight	Resident Teacher	LecturerConstraint.Weight nếu vi phạm
+Multi-session gap ≥ 2 ngày	-50	Multi-session	Mỗi buổi cách < 2 ngày
+Timezone GV Online	-30	Online Guest	Slot convert JST ngoài 8h-18h
+GV mời: AvailableWindow gần đầy	-1000	Guest Teacher	Near-hard: slot ngoài window
+
+7. Luồng Dữ liệu — API Endpoints
+7.1 Endpoint chính
+Endpoint	Method	Role	Mô tả
+/api/schedule/solve	POST	Admin	Trigger solver pipeline bất đồng bộ, trả jobId
+/api/schedule/result/{id}	GET	Admin/Lecturer	Polling kết quả + ConflictReport
+/api/schedule/scenarios	POST	Admin	Tạo scenario đầu vào mới
+/api/schedule/scenarios/{id}	GET	Admin/Lecturer	Xem scenario + trạng thái
+/api/constraints	POST	Lecturer	GV đăng ký constraint của mình
+/api/available-windows	POST	GV mời	Đăng ký AvailableWindow học kỳ
+
+7.2 Async Job Pattern — Tránh HTTP timeout
+TabuSearch 2000×200 có thể chạy 5-30 giây tuỳ dataset. Không thể để đồng bộ trong request:
+
+// POST /api/schedule/solve → ngay lập tức trả về { "jobId": "uuid-xyz", "status": "Queued" }  // IHostedService chạy nền: // 1. Validate → 2. DSatur → 3. TabuSearch → 4. ConflictReport → 5. Persist  // GET /api/schedule/result/uuid-xyz → polling { "status": "Running", "phase": "TabuSearch", "iteration": 450, "progress": 22 } // Sau khi xong: { "status": "Completed", "score": { "hard": 0, "soft": -142 },   "conflicts": [...], "scheduleId": "..." }
+
+7.3 Workflow Admin — Timeline thực tế
+Thời điểm	Người thực hiện	Hành động
+T - 3 tuần	GV mời giảng	Submit AvailableWindow cho toàn học kỳ
+T - 2 tuần	Admin	LOCK AvailableWindow → GV mời không sửa được
+T - 2 tuần	GV thường trú	Submit LecturerConstraint (preference, slot bận)
+T - 1 tuần	Admin	POST /solve → Polling → Xem ConflictReport → Xử lý thủ công nếu cần
+T - 3 ngày	Admin	Review lịch → điều chỉnh nhỏ (nếu có) → Approve
+Đầu học kỳ	Admin	PATCH /schedule/publish → Lock toàn bộ → GV/SV xem lịch
+
+8. Kế hoạch Implement — Theo thứ tự
+Sprint 1 (1-2 tuần) — Domain Model mới
+•	Thêm entity Faculty, Major, CurriculumEntry
+•	Thêm entity CourseSection với StudentGroupIds, Teachers (pool)
+•	Thêm entity SectionTeacher (SessionIndex?, Role)
+•	Sửa Lesson: thêm CourseSectionId, SessionIndex
+•	Thêm Teacher.TeacherType, Teacher.Timezone, Teacher.MaxSlotsPerWeek
+•	Thêm Course.DeliveryMode, Course.SessionsPerWeek
+•	Thêm AvailableWindow entity (IsLocked)
+•	Thêm ScheduleConflict entity
+•	Migrate EF Core — bỏ InMemoryRepository
+
+Sprint 2 (2-3 tuần) — Solver mới
+•	Implement GraphColoringSolver thay FirstFitSolver
+•	BuildConflictGraph: check GV + Room + StudentGroup + Multi-session + Elective
+•	DSatur priority ordering: Guest > Required×Multi > Cross-dept > Resident > Elective
+•	GetValidSlots: whitelist cho Guest, blacklist cho Resident
+•	Timezone check cho GV Online Nhật Bản
+•	Tune TabuSearch: 2000 iter, 60:40 ratio, adaptive stopping 500
+•	Implement ConflictReporter
+•	Chuyển sang async job (IHostedService)
+
+Sprint 3 (1-2 tuần) — API & Security
+•	Thêm [HasPermission] vào ScheduleController
+•	Implement AvailableWindow lock workflow
+•	POST /available-windows, POST /constraints endpoints
+•	GET /schedule/result/{id} polling endpoint
+•	Vá JWT: Replace("Bearer ") → OrdinalIgnoreCase
+•	CORS whitelist domain cụ thể
+•	Rate limiting trên auth endpoints
+
+Sprint 4 (1 tuần) — Testing & Benchmark
+•	Integration test: full pipeline với dataset thực từ Excel
+•	Benchmark HardSoftScore: dataset 28 lớp HP vs dataset lớn hơn
+•	Unit test: GetValidSlots, ScoreSlot, ConflictReporter
+•	Load test: async job với 5 scenario chạy đồng thời
+•	Validate: lịch output đúng với lịch Excel gốc làm baseline
